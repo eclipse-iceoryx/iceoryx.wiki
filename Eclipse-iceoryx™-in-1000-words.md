@@ -1,6 +1,8 @@
-# Theory of Data Transfer relativity: Virtually limitless transmission at constant time
+# Theory of Data Transfer relativity;<br/> Virtually limitless transmission at constant time
 
+<p align="center">
 <img src="https://user-images.githubusercontent.com/8661268/70233652-4aa6d180-175f-11ea-8524-2344e0d3935c.png" height="200">
+</p>
 
 ## Background
 iceoryx has its origins in the automotive domain. In the last decades we had there an evolution from engine control systems to driver assistance and finally automated driving. Along with this evolution the data exchanged between different threads of execution within an Electronic Control Unit (ECU) increased from KB/s to GB/s (see figure 1).
