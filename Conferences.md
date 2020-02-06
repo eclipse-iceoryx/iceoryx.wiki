@@ -19,8 +19,7 @@ Come chat with us about Eclipse iceoryx!
 * **Speakers**: Christian.Eltzschig2 [at] de.bosch.com, Simon.Hoinkis2 [at] de.bosch.com
 * **Topic**: Introduction to iceoryx
 * **Video**: https://video.fosdem.org/2020/UD2.218A/ema_iceoryx.mp4
-* **Slides**: https://fosdem.org/2020/schedule/event/ema_iceoryx/attachments/slides/3723/export/events/attachments
-/ema_iceoryx/slides/3723/introduction_to_iceoryx_fosdem_2020.pdf
+* **Slides**: https://fosdem.org/2020/schedule/event/ema_iceoryx/attachments/slides/3723/export/events/attachments/ema_iceoryx/slides/3723/introduction_to_iceoryx_fosdem_2020.pdf
 
 ## 2019
 
