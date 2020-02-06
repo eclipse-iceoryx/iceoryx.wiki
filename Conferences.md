@@ -11,7 +11,9 @@ Come chat with us about Eclipse iceoryx!
 
 # Past conferences:
 
-## FOSDEM, Brussels, Belgium
+## 2020
+
+### FOSDEM, Brussels, Belgium
 
 * **Date/time**: 1st February 2020, 12:30 PM
 * **Speakers**: Christian.Eltzschig2 [at] de.bosch.com, Simon.Hoinkis2 [at] de.bosch.com
@@ -20,7 +22,9 @@ Come chat with us about Eclipse iceoryx!
 * **Slides**: https://fosdem.org/2020/schedule/event/ema_iceoryx/attachments/slides/3723/export/events/attachments
 /ema_iceoryx/slides/3723/introduction_to_iceoryx_fosdem_2020.pdf
 
-## ROSCon, Macau
+## 2019
+
+### ROSCon, Macau
 
 * **Date/time**: 1st November 2019, 14:00 PM
 * **Speakers**: Karsten.Knese [at] us.bosch.com, Michael.Poehnl [at] de.bosch.com
