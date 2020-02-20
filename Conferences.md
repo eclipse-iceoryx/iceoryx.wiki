@@ -4,10 +4,16 @@ Come chat with us about Eclipse iceoryx!
 
 ## 12th AUTOSAR Open Conference, Lisbon, Portugal
 
-* **Date/time**: 3rd March 2020, 12:30 PM
-* **Speaker**: Ulrich.Freund [at] de.bosch.com
+* **Date/time**: March 3, 2020, 12:30 PM
+* **Speaker**: Michael.Poehnl [at] de.bosch.com
 * **Topic**: Using ARA for ADAS Systems
 * **Link**: https://www.autosar.org/aoc2020/
+
+## ETAS Connections 2020, Stuttgart, Germany
+* **Date/time**: March 23 and 24, 2020
+* **Speaker**: Michael.Poehnl [at] de.bosch.com
+* **Topic**: The big data rate challenge on modern ECUs
+* **Link**: https://www.etas.com/en/company/etas-connections-2020.php
 
 # Past conferences:
 
@@ -15,7 +21,7 @@ Come chat with us about Eclipse iceoryx!
 
 ### FOSDEM, Brussels, Belgium
 
-* **Date/time**: 1st February 2020, 12:30 PM
+* **Date/time**: February 1, 2020, 12:30 PM
 * **Speakers**: Christian.Eltzschig2 [at] de.bosch.com, Simon.Hoinkis2 [at] de.bosch.com
 * **Topic**: Introduction to iceoryx
 * **Video**: https://video.fosdem.org/2020/UD2.218A/ema_iceoryx.mp4
@@ -25,8 +31,8 @@ Come chat with us about Eclipse iceoryx!
 
 ### ROSCon, Macau
 
-* **Date/time**: 1st November 2019, 14:00 PM
+* **Date/time**: November 1, 2019, 14:00 PM
 * **Speakers**: Karsten.Knese [at] us.bosch.com, Michael.Poehnl [at] de.bosch.com
-* **Topic**: A true zero copy RMW implementation for ROS2
+* **Topic**: A true zero-copy RMW implementation for ROS2
 * **Video**: https://vimeo.com/379127778
 * **Slides**: https://roscon.ros.org/2019/talks/roscon2019_truezerocopy.pdf
