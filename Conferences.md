@@ -2,22 +2,24 @@ Come chat with us about Eclipse iceoryx!
 
 # Upcoming conferences:
 
-## 12th AUTOSAR Open Conference, Lisbon, Portugal
+None
+
+# Past conferences:
+
+## 2020
+
+## 12th AUTOSAR Open Conference, Lisbon, Portugal **canceled**
 
 * **Date/time**: March 3, 2020, 12:30 PM
 * **Speaker**: Michael.Poehnl [at] de.bosch.com
 * **Topic**: Using ARA for ADAS Systems
 * **Link**: https://www.autosar.org/aoc2020/
 
-## ETAS Connections 2020, Stuttgart, Germany
+## ETAS Connections 2020, Stuttgart, Germany **canceled**
 * **Date/time**: March 23 and 24, 2020
 * **Speaker**: Michael.Poehnl [at] de.bosch.com
 * **Topic**: The big data rate challenge on modern ECUs
 * **Link**: https://www.etas.com/en/company/etas-connections-2020.php
-
-# Past conferences:
-
-## 2020
 
 ### FOSDEM, Brussels, Belgium
 
