@@ -1,0 +1,1 @@
+The Eclipse iceoryx developer meetup happens bi-weekly. It is work-in-progress.
