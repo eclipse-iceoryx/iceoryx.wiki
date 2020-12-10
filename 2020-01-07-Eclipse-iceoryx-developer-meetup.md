@@ -3,6 +3,8 @@
 
 **Time:** 17:00 CET
 
+**Link:** https://eclipse.zoom.us/j/95918504483?pwd=RWM5Y1pkeStKVDZsU09EY1hnclREUT09
+
 ## Attendees
 * Max Mustermann, max.mustermann@mustercompany.com
 * John Doe, john.doe@doecompany.com
