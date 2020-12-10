@@ -1,7 +1,7 @@
 # Eclipse iceoryx developer meetup
-Date:  2020/01/07
+**Date:**  2020/01/07
 
-Time: 17:00 CET
+**Time:** 17:00 CET
 
 ## Attendees
 * Max Mustermann, max.mustermann@mustercompany.com
