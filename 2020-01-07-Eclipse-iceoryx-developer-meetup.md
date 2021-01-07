@@ -13,8 +13,9 @@
 1. General: Introduction of new participants, 10 mins
 2. General: Are there other agenda points?, 2 mins
 3. Feature Requests / Feedback / Bug Reports, 20 mins 
+4. New "Automotive" top level project in Eclipse, shall we move iceoryx from "Technology" to "Automotive", 5 mins
 5. Recap release iceoryx_0.9, 10 mins
-5. Contributions Apex.AI for iceoryx_1.0, 10 mins
+6. Contributions Apex.AI for iceoryx_1.0, 10 mins
 
 ## Minutes
 ### Agenda point 1
