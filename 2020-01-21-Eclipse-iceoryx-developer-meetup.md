@@ -12,7 +12,7 @@
 ## Agenda
 1. General: Introduction of new participations, 10 mins
 2. General: Are there other agenda points?, 2 mins
-3. Agenda point 1, 4 mins
+3. License header: Can we get rid of the data? 5-10 mins
 4. Agenda point 2, 4 mins
 ## Minutes
 ### Agenda point 1
