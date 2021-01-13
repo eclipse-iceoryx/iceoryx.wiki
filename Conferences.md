@@ -2,7 +2,13 @@ Come chat with us about Eclipse iceoryx!
 
 # Upcoming conferences:
 
-None
+## 2021
+
+### FOSDEM, Online
+
+* **Date/time**: February 6, 2021, 14:30 PM
+* **Speakers**: Christian.Eltzschig2 [at] de.bosch.com, Simon.Hoinkis2 [at] de.bosch.com
+* **Topic**: Safety and open source, oh my?
 
 # Past conferences:
 
