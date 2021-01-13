@@ -7,7 +7,7 @@ Come chat with us about Eclipse iceoryx!
 ### FOSDEM, Online
 
 * **Date/time**: February 6, 2021, 14:30 PM
-* **Speakers**: Christian.Eltzschig2 [at] de.bosch.com, Simon.Hoinkis2 [at] de.bosch.com
+* **Speakers**: christian.eltzschig [at] apex.ai, simon.hoinkis [at] apex.ai
 * **Topic**: Safety and open source, oh my?
 
 # Past conferences:
