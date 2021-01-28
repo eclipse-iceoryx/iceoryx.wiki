@@ -1,5 +1,5 @@
 # Eclipse iceoryx developer meetup
-**Date:**  2020/01/07
+**Date:**  2021/01/07
 
 **Time:** 17:00 CET
 
