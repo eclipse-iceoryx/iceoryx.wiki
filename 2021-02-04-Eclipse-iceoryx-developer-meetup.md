@@ -35,5 +35,6 @@
 - Julian Mueller will provide Fuzzing Wrappers based on AFL (American Fuzzy Lop)
 ### Agenda point 6
 - JSON as alternative to TOML config files 
+- Using [tiny JSON](https://github.com/rafagafe/tiny-json/blob/master/tiny-json.c) 
 - MIT license should be fine (TOML dependency is also MIT)
 - Michael Pöhnl to create a ticket for Eclipse clarification (Input from Martin Hintz)
