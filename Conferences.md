@@ -2,6 +2,10 @@ Come chat with us about Eclipse iceoryx!
 
 # Upcoming conferences:
 
+None
+
+# Past conferences:
+
 ## 2021
 
 ### FOSDEM, [Online](https://fosdem.org/2021/)
@@ -9,8 +13,6 @@ Come chat with us about Eclipse iceoryx!
 * **Date/time**: February 7, 2021, 14:30 PM
 * **Speakers**: christian.eltzschig [at] apex.ai, simon.hoinkis [at] apex.ai
 * **Topic**: Safety and open source, oh my?
-
-# Past conferences:
 
 ## 2020
 
