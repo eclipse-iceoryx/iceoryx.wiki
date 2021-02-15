@@ -38,3 +38,4 @@
 - Using [tiny JSON](https://github.com/rafagafe/tiny-json/blob/master/tiny-json.c) 
 - MIT license should be fine (TOML dependency is also MIT)
 - Michael Pöhnl to create a ticket for Eclipse clarification (Input from Martin Hintz)
+  - https://dev.eclipse.org/ipzilla/show_bug.cgi?id=23041
