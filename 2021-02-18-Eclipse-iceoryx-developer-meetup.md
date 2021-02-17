@@ -11,6 +11,7 @@
 
 ## Agenda
 1. General: Are there other agenda points?, 2 mins
+2. [tiny-json Eclipse CQ](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=23041), 5 min, Pöhnl
 
 ## Minutes
 ### Agenda point 
