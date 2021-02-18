@@ -11,7 +11,8 @@
 
 ## Agenda
 1. General: Are there other agenda points?, 2 mins
-2. [tiny-json Eclipse CQ](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=23041), 5 min, Pöhnl
+1. [tiny-json Eclipse CQ](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=23041), 5 min, Pöhnl
+1. Refactoring of roudi_process/process_manager (short sync), 5 min, Hintz
 
 ## Minutes
 ### Agenda point 
