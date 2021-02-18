@@ -7,6 +7,13 @@
 
 ## Attendees
 * Michael Pöhnl, Apex
+* Christian Eltzschig, Apex
+* Dietrich Krönke, Apex
+* Martin Hintz, Bosch
+* Mathias Kraus, Apex
+* Marika Lehmann, Apex
+* Jeff Ithier, Apex 
+
 
 
 ## Agenda
@@ -18,4 +25,14 @@
 1. Introspection output. How to deal with multi page output over SSH?, 5 min, Hintz
 
 ## Minutes
-### Agenda point 
+### Agenda point 3
+- Planned release date is April 1th, 2021
+- Code freeze March 18th, 2021
+### Agenda point 4
+- Refactoring of roudi_process/process_manager currently no topic
+- Other topics
+  - Direct introspection logging in file without the existing client (also memory optimization, and better format for parsing), also agenda point 6
+  - Code refactoring according to CONTRIBUTING.md [naming convention](https://github.com/eclipse-iceoryx/iceoryx/blob/master/CONTRIBUTING.md#naming-conventions). All files that have f_*
+  - Doxygen refactoring  
+### Agenda point 5 
+- This is a bug and not a feature
