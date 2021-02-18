@@ -13,6 +13,8 @@
 * Mathias Kraus, Apex
 * Marika Lehmann, Apex
 * Jeff Ithier, Apex 
+* Simon Hoinkis, Apex
+* Matthias Killat, Apex
 
 
 
