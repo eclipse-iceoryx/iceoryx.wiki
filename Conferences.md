@@ -13,6 +13,8 @@ None
 * **Date/time**: February 7, 2021, 14:30 PM
 * **Speakers**: christian.eltzschig [at] apex.ai, simon.hoinkis [at] apex.ai
 * **Topic**: Safety and open source, oh my?
+* **Video**: https://video.fosdem.org/2021/D.embedded/safety_and_open_source.mp4
+* **Slides**: https://fosdem.org/2021/schedule/event/safety_and_open_source/attachments/slides/4545/export/events/attachments/safety_and_open_source/slides/4545/20210207_FOSDEM_Safety_and_open_source_oh_my.pdf
 
 ## 2020
 
