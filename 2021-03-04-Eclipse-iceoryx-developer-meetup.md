@@ -13,7 +13,7 @@
 1. [tiny-json Eclipse CQ](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=23041), 5 min, Pöhnl
 1. Testing 1.0 Release with QNX, 5 min, Pöhnl
 1. Status 1.0 Release, 15 min, Pöhnl
-1. OfferOnCreate and SubscribeOnCreate #584, 5 min Pöhnl
+1. OfferOnCreate and SubscribeOnCreate [#584](https://github.com/eclipse-iceoryx/iceoryx/pull/584), 5 min Pöhnl
 
 ## Minutes
 ### Agenda point 1
