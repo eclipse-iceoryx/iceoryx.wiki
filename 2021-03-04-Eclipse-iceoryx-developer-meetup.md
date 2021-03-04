@@ -55,7 +55,8 @@ Outlook 2.0 release
 - request/response communication 
 - SOME/IP bridge (with first binding to vSOME/IP)
 - refactoring of service discovery 
-- tiny-json support (from Bosch) 
+- tiny-json support (from Bosch?)
+- Listener 
 - planned roughly for Q3 2021
 
 ### Agenda point 10 
