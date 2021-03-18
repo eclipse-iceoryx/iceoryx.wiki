@@ -16,7 +16,7 @@
 * Carolina Garzon Garcia-Banos, Bosch
 * Christian Eltzschig, Apex.AI
 * Oliver Schünemann, Bosch
-* Bob, Apex.AI
+* Mathias Kraus (Bob), Apex.AI
 * Somnath Holkar, Avin Systems
 * Matthias Killat, Apex.AI
 
