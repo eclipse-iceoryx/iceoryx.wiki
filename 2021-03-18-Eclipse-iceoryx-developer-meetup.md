@@ -19,7 +19,7 @@
 * Mathias Kraus (Bob), Apex.AI
 * Somnath Holkar, Avin Systems
 * Matthias Killat, Apex.AI
-
+* Simon Hoinkis, Apex.AI
 
 
 ## Agenda
