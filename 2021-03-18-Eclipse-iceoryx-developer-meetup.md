@@ -10,14 +10,14 @@
 * Andy Riexinger, Bosch
 * Marika Lehmann, Apex.AI
 * Bernhard Eickhoff, Bosch
-* Indra, Avin
-* Jimmy, Bosch
+* Indra, Avin Systems
+* Jimmy Belloche, Bosch
 * Dietrich Krönke, Apex.AI
-* Carolina, Bosch
-* Christian, Apex.AI
-* Oliver
+* Carolina Garzon Garcia-Banos, Bosch
+* Christian Eltzschig, Apex.AI
+* Oliver Schünemann, Bosch
 * Bob, Apex.AI
-* Somnath Holkar
+* Somnath Holkar, Avin Systems
 * Matthias Killat, Apex.AI
 
 
@@ -34,18 +34,21 @@
 
 ## Minutes
 
+1. Other agenda points
+* No other agenda points
+
 2. Toolchain files
 * Everyone agreed to merge the pull request to have a common toolchain file for QNX build
 
 3. TOML parser fuzz test
 * TOML parser throws exceptions
 * Do we want to use exceptions in production code?
-  * Exceptions and heap are to be avoided in iceoryx
-  * Bob suggest to wrap calls in a `try {} catch {}` block to gracefully shutdown RouDi
-  * Martin will create issue and attach output of AFL
+  * Exceptions and heap are forbidden in iceoryx
+* Bob suggest to wrap calls in a `try {} catch {}` block to gracefully shutdown RouDi
+* Martin will create issue and attach output of AFL
 
 * Side question regarding running RouDi twice
-  * Dietrich will create ticket for SWE.6 integration tests
+  * Dietrich will create [issue](https://github.com/eclipse-iceoryx/iceoryx/issues/621) for SWE.6 integration tests
 
 4. Update iceoryx logo
 * Simon showed two iceoryx logo proposals
@@ -61,9 +64,17 @@
 
 7. Important PR that need to go into v1.0
 
-List of PR that needs to be merged:
-* 
+* #619
+* #618
+* #614
+* #610
+* #608
+* #606
+* #598
+* #593
+* #587
+* #579 
 
 8. Listener introduction
-* Christian presented `ice_callbacks_publisher.cpp`
+* Christian presented `iceoryx_examples/icecallbacks/ice_callbacks_publisher.cpp`
 * Will be available in RC1 release
