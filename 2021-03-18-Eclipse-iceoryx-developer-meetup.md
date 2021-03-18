@@ -10,7 +10,7 @@
 
 ## Agenda
 1. General: Are there other agenda points?, 2 mins
-1. Toolchain files (see #609) - commit generic toolchain files to the repo (e.g. for QNX)?, Hintz 5 min
+1. Toolchain files (see [#609](https://github.com/eclipse-iceoryx/iceoryx/issues/609)) - commit generic toolchain files to the repo (e.g. for QNX)?, Hintz 5 min
 1. TOML parser fuzz test (-> RouDi crashes found), Hintz, 5 min
 
 
