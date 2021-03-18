@@ -15,6 +15,7 @@
 1. New proposals for iceoryx logo, Hoinkis, 10 min 
 1. Naming of iceoryx releases, Hoinkis, 10 min
 1. Eclipse release for 1.0.0, Krönke, 5 min
+1. Which are the important pull request we have to merge before RC1 on April 1st, Hoinkis, 10
 1. New API element, Listener, Eltzschig, 5 min
 
 
