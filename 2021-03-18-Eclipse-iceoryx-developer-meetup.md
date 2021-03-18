@@ -6,6 +6,20 @@
 **Link:** https://eclipse.zoom.us/j/95918504483?pwd=RWM5Y1pkeStKVDZsU09EY1hnclREUT09
 
 ## Attendees
+* Martin Hintz, Bosch
+* Andy Riexinger, Bosch
+* Marika Lehmann, Apex.AI
+* Bernhard Eickhoff, Bosch
+* Indra, Avin
+* Jimmy, Bosch
+* Dietrich Krönke, Apex.AI
+* Carolina, Bosch
+* Christian, Apex.AI
+* Oliver
+* Bob, Apex.AI
+* Somnath Holkar
+* Matthias Killat, Apex.AI
+
 
 
 ## Agenda
@@ -18,5 +32,38 @@
 1. Which are the important pull request we have to merge before RC1 on April 1st, Hoinkis, 10
 1. New API element, Listener, Eltzschig, 5 min
 
-
 ## Minutes
+
+2. Toolchain files
+* Everyone agreed to merge the pull request to have a common toolchain file for QNX build
+
+3. TOML parser fuzz test
+* TOML parser throws exceptions
+* Do we want to use exceptions in production code?
+  * Exceptions and heap are to be avoided in iceoryx
+  * Bob suggest to wrap calls in a `try {} catch {}` block to gracefully shutdown RouDi
+  * Martin will create issue and attach output of AFL
+
+* Side question regarding running RouDi twice
+  * Dietrich will create ticket for SWE.6 integration tests
+
+4. Update iceoryx logo
+* Simon showed two iceoryx logo proposals
+* At some point vote and decide with the community
+
+5. iceoryx release names
+* Please vote: https://dudle.inf.tu-dresden.de/vA3GSel9vg/
+
+6. v1.0 Release
+* RC1 release on 2021/04/01
+* Final Eclipse release on 2021/04/30
+* Best release ever!
+
+7. Important PR that need to go into v1.0
+
+List of PR that needs to be merged:
+* 
+
+8. Listener introduction
+* Christian presented `ice_callbacks_publisher.cpp`
+* Will be available in RC1 release
