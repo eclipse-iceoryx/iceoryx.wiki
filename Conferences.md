@@ -20,7 +20,7 @@ None
 
 ## 12th AUTOSAR Open Conference, Lisbon, Portugal
 
-**canceled**
+**cancelled**
 
 * **Date/time**: March 3, 2020, 12:30 PM
 * **Speaker**: Michael.Poehnl [at] de.bosch.com
@@ -29,7 +29,7 @@ None
 
 ## ETAS Connections 2020, Stuttgart, Germany
 
-**canceled**
+**cancelled**
 
 * **Date/time**: March 23 and 24, 2020
 * **Speaker**: Michael.Poehnl [at] de.bosch.com
