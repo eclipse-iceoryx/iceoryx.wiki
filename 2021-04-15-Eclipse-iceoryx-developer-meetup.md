@@ -16,5 +16,6 @@
 1. Sending dynamic data types [#594](https://github.com/eclipse-iceoryx/iceoryx/issues/594), Eltzschig, 10 min 
 1. Bug or Feature (duration): 1_s - 2_s + 3_s != 1_s + 3_s - 2_s?, Hintz, 5 min
 1. Usage of std converter, e.g. `std::to_string`, Hintz, 5 min
+1. How to continue with Vector PR https://github.com/eclipse-iceoryx/iceoryx/pull/491, Kraus, 15 min
 
 ## Minutes
