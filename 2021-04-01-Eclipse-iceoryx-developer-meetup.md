@@ -11,6 +11,7 @@
 * Carolina Garcia-Banos Garzon, Bosch  
 * Christian Eltzschig, Apex.AI 
 * Mathias Kraus, Apex.AI
+* Simon Hoinkis, Apex.AI
 
 
 ## Agenda
