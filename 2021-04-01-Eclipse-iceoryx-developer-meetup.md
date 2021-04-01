@@ -28,3 +28,4 @@
 
 5. How to continue with Vector PR  
 * Mathias Kraus (aka Bob) suggests to use the buffer from the MPMC queue for the vector. Proposal is to discuss this in the next developer meeting    
+* see https://github.com/eclipse-iceoryx/iceoryx/pull/491#discussion_r562770965
