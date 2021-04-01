@@ -12,10 +12,10 @@
 
 ## Agenda
 1. General: Are there other agenda points?, 2 mins
-1. Eclipse release for 1.0.0, Pöhnl, 5 min
-1. 1.0.0 RC1 -> 0.99.0 because of ROS process, 5 min 
+1. Eclipse release for Almond, Pöhnl, 5 min
+1. Almond RC1 -> 0.99.0 because of ROS process, 5 min 
+1. New [iceoryx logo](https://user-images.githubusercontent.com/55156294/113277124-b6139b80-92e0-11eb-92ed-e9c5439fdae5.png) will be rolled out with final Almond release
 1. Sending dynamic data types [#594](https://github.com/eclipse-iceoryx/iceoryx/issues/594), Eltzschig, 10 min 
-
 
 ## Minutes
 
