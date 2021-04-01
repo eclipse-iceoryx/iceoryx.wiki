@@ -13,6 +13,7 @@
 ## Agenda
 1. General: Are there other agenda points?, 2 mins
 1. Eclipse release for 1.0.0, Pöhnl, 5 min
+1. 1.0.0 RC1 -> 0.99.0 because of ROS process, 5 min 
 1. Sending dynamic data types [#594](https://github.com/eclipse-iceoryx/iceoryx/issues/594), Eltzschig, 10 min 
 
 
