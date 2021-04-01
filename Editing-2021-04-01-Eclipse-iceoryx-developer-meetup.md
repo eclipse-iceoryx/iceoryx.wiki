@@ -18,3 +18,4 @@
 ## Minutes
 
 1. Other agenda points
+*
