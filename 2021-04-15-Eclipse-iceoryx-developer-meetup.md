@@ -14,6 +14,10 @@
 ## Agenda
 1. General: Are there other agenda points?, 2 mins
 1. Sending dynamic data types [#594](https://github.com/eclipse-iceoryx/iceoryx/issues/594), Eltzschig, 10 min 
+1. Tracking activities in Project Boards, Hintz, 5 min
+  - v1.0 -> for the 1.0 LTS release
+  - Sprints -> I guess ApexAI sprint schedule?
+  - What about other activities/issues that are in progress but don't fit in theses 2?
 1. Bug or Feature (duration): 1_s - 2_s + 3_s != 1_s + 3_s - 2_s?, Hintz, 5 min
 1. Usage of std converter, e.g. `std::to_string`, Hintz, 5 min
 1. How to continue with Vector PR https://github.com/eclipse-iceoryx/iceoryx/pull/491, Kraus, 15 min
