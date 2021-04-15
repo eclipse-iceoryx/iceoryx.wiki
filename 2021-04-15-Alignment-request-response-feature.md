@@ -17,6 +17,7 @@
 * Arnaud Riess, Bosch
 * Bastian Baetz, Bosch
 * Shankara Narayanan, Bosch
+* Simon Hoinkis, Apex.AI
 
 ## Agenda
 1. Current state and rough design, Pöhnl 15 min
