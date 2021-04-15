@@ -8,9 +8,32 @@
 ## Attendees
 
 * Michael Pöhnl, Apex.AI
-
-
+* Oliver Schünemann, Bosch
+* Nihal, Bosch 
+* Indramani Arora, Avin Systems
+* Mathias "Bob" Kraus, Apex.AI
+* Marika Lehmann, Apex.AI
+* Paul Broze, Bosch
+* Arnaud Riess, Bosch
+* Bastian Baetz, Bosch
+* Shankara Narayanan, Bosch
 
 ## Agenda
 1. Current state and rough design, Pöhnl 15 min
-...
+1. Next steps
+
+## Minutes
+1. Next steps 
+* Creating separate issues for the sub-tasks? On demand
+* Collect the use cases and expected behavior, design document -> Indra
+* Introducing option structs for client and server -> Indra
+* Rethinking of client/server header -> Indra
+* Rethinking and naming of the client/server port APIs -> Bob 
+* Introduction of the custom chunk header for requests and responses -> Bob 
+* In parallel port implementation and unit/integration tests
+* In parallel implement and test the different user APIs
+ 
+
+
+
+
