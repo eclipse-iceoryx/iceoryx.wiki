@@ -24,7 +24,8 @@
 
 ## Agenda
 1. General: Are there other agenda points?, 2 mins
-1. Integration of Axivion code scan, Krönke, 10 min 
+1. Integration of Axivion code scan, Krönke, 10 min
+1. iceoryx goes ROS and Cyclone, Pöhnl, 10 min 
 
 
 ## Minutes
