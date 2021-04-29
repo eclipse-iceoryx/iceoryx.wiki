@@ -9,23 +9,17 @@
 
 * Michael Pöhnl, Apex.AI
 * Bernhard Eickhoff, Bosch
-* Christian "Ronny" Eltzschig, Apex.AI
 * Indramani Arora, Avin Systems
-* Marika Lehmann, Apex.AI 
-* Matthias Killat, Apex.AI
-* Stephan Schnitzer, Bosch
-* Martin Hintz, Bosch
-* Mathias "Bob" Kraus, Apex.AI
-* Oliver Schünemann, Bosch
-* Dietrich Krönke, Apex.AI
 * Simon Hoinkis, Apex.AI
-* Jeff Ithier, Apex.AI
+* Dietrich Krönke, Apex.AI
+* Shankara, Bosch 
 
 
 ## Agenda
 1. General: Are there other agenda points?, 2 mins
 1. Integration of Axivion code scan, Krönke, 10 min
-1. iceoryx goes ROS and Cyclone, Pöhnl, 10 min 
+1. iceoryx goes ROS 2 and Cyclone, Pöhnl, 10 min
+1. Discussion  
 
 
 ## Minutes
