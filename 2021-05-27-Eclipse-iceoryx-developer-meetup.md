@@ -8,18 +8,21 @@
 ## Attendees
 
 * Michael Pöhnl, Apex.AI
-* Bernhard Eickhoff, Bosch
 * Indramani Arora, Avin Systems
-* Simon Hoinkis, Apex.AI
 * Dietrich Krönke, Apex.AI
-* Shankara, Bosch 
-
+* Mathias Kraus, Apex.AI
+* Marika Lehmann, Apex.AI 
+* Christian Eltzschig, Apex.AI
+* Matthias Killat, Apex.AI
+* Akbar Mirkar, Avin Systems
 
 ## Agenda
 1. General: Are there other agenda points?, 2 mins
 1. Demo: ROS2 with Cyclone + iceoryx, Killat, 15 min
 1. How to continue with vector that supports size 0, Kraus, 5 min
-1. Status request/response feature, Kraus, 10 min
+1. Status request/response feature and Q&A, Kraus, 10 min
 
 
 ## Minutes
+* ROS2 with Cyclone + iceoryx
+  1. howto https://github.com/ros2/rmw_cyclonedds/pull/303
