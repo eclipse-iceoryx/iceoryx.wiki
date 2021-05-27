@@ -8,7 +8,6 @@
 ## Attendees
 
 * Michael Pöhnl, Apex.AI
-
 * Bernhard Eickhoff, Bosch
 * Indramani Arora, Avin Systems
 * Simon Hoinkis, Apex.AI
