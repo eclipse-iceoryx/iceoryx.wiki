@@ -18,7 +18,7 @@
 ## Agenda
 1. General: Are there other agenda points?, 2 mins
 1. Demo: ROS2 with Cyclone + iceoryx, Killat, 15 min
-1. How to continue with vector that supoprts size 0, Kraus, 5 min
+1. How to continue with vector that supports size 0, Kraus, 5 min
 1. Status request/response feature, Kraus, 10 min
 
 
