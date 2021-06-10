@@ -13,7 +13,7 @@
 * Dietrich Krönke, Apex.AI
 * Marika Lehmann, Apex.AI
 * Indra, Avin Systems
-* Saravanacoumar DOURECANNOU, ETAS GmbH
+* Saravanacoumar Dourecannou, ETAS GmbH
 * Abhinav Srivastava, ETAS GmbH
 
 
@@ -52,3 +52,7 @@
    * Everyone check if this is working :) Please give feedback in #841
    * Switch to v1.10 should be easy
    * Adapting old code is not necessary in the first place (good first issue)
+
+6. Question about how `WaitSet` and `Listener` can be used and what the different max values mean
+   * MAX_NUMBER_OF_CONDITION_VARIABLES => Every `WaitSet` needs one condition variable
+   * First template param changes number of attachable subscribers`template <uint64_t Capacity = MAX_NUMBER_OF_ATTACHMENTS_PER_WAITSET> class WaitSet`
