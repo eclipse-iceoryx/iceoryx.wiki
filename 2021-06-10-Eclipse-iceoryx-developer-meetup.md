@@ -12,7 +12,7 @@
 * Oliver Schünemann, Robert Bosch GmbH
 * Dietrich Krönke, Apex.AI
 * Marika Lehmann, Apex.AI
-* Indra, Avin Systems
+* Indramani Arora, Avin Systems
 * Saravanacoumar Dourecannou, ETAS GmbH
 * Abhinav Srivastava, ETAS GmbH
 
