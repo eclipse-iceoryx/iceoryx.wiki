@@ -52,5 +52,3 @@
    * Everyone check if this is working :) Please give feedback in #841
    * Switch to v1.10 should be easy
    * Adapting old code is not necessary in the first place (good first issue)
-
-6. 
