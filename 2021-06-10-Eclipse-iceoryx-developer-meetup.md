@@ -10,6 +10,12 @@
 * Simon Hoinkis, Apex.AI
 * Mathias "Bob" Kraus, Apex.AI
 * Oliver Schünemann, Robert Bosch GmbH
+* Dietrich Krönke, Apex.AI
+* Marika Lehmann, Apex.AI
+* Indra, Avin Systems
+* Saravanacoumar DOURECANNOU, ETAS GmbH
+* Abhinav Srivastava, ETAS GmbH
+
 
 
 ## Agenda
@@ -25,3 +31,26 @@
 
 ## Minutes
 
+2. * Indra and Bob are working on this feature
+   * PoC available
+   * Design document in review #819
+   * Next two weeks:
+     * Sample will be refactored (Indra)
+     * `PoshRuntimeMock` `Server`- and `ClientPorts` (Bob)
+
+3. * DDD finished: https://github.com/eclipse-iceoryx/iceoryx/blob/master/doc/design/service-discovery.md
+   * Next two weeks:
+      * Internal data structure of `ServiceRegistry`
+      * Design Document/PoC `StatusPort`'s
+
+4. * Oliver asked if the `vector<foo,0>` implementation will be finished of by Apex.AI (Bob)
+   * #491 (previous implemenation) was closed and not merged
+   * Bob will implement the feature and add Stephan as reviewer
+
+5. * GTest v1.8 is used currently
+   * Mocking is really cumbersome
+   * Everyone check if this is working :) Please give feedback in #841
+   * Switch to v1.10 should be easy
+   * Adapting old code is not necessary in the first place (good first issue)
+
+6. 
