@@ -14,6 +14,7 @@
 1. General: Are there other agenda points?, 2 mins
 1. Status Update: Request/response feature, Kraus, 10 min
 1. Status Update: Service discovery enhancement, Hoinkis, 10 min
+1. Basic Windows Support available, Eltzschig, 10 min
 
 
 ## Minutes
