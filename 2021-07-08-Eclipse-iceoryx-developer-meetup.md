@@ -11,7 +11,7 @@
 
 ## Agenda
 1. General: Are there other agenda points?, 2 mins
-1. Discussion about #873, Indra, 10 mins
+1. Discussion about [#873 Sending data to event groups](https://github.com/eclipse-iceoryx/iceoryx/issues/873), Indra, 10 mins
 
 ## Minutes
 
