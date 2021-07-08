@@ -13,3 +13,4 @@ Dates and time for your specific timezone can be seen in the [ROS calendar](http
 * [2021-05-27](https://github.com/eclipse-iceoryx/iceoryx/wiki/2021-05-27-Eclipse-iceoryx-developer-meetup)
 * [2021-06-10](https://github.com/eclipse-iceoryx/iceoryx/wiki/2021-06-10-Eclipse-iceoryx-developer-meetup)
 * [2021-06-24](https://github.com/eclipse-iceoryx/iceoryx/wiki/2021-06-24-Eclipse-iceoryx-developer-meetup)
+* [2021-07-08](https://github.com/eclipse-iceoryx/iceoryx/wiki/2021-07-08-Eclipse-iceoryx-developer-meetup)
