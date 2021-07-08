@@ -11,7 +11,7 @@
 
 ## Agenda
 1. General: Are there other agenda points?, 2 mins
-1. 
+1. Discussion about #873, Indra, 10 mins
 
 ## Minutes
 
