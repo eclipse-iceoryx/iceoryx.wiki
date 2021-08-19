@@ -8,14 +8,20 @@
 ## Attendees
 
 * Christian Eltzschig, Apex.AI
-* Dietrich Krönke, Apex.AI
-* Matthias Killat, Apex.AI
 * Mathias "Bob" Kraus, Apex.AI
+4 Joel, Bosch
+* Tom Hudson, Bosch
 
 ## Agenda
 1. General: Are there other agenda points?, 2 mins
 2. Does anyone would like to contribute a feature?, 2 mins
-2. Fix clang-tidy warnings and API changes [issue #889](https://github.com/eclipse-iceoryx/iceoryx/issues/889), Christian, 10 mins
-3. Best practices for Pull Requests, Christian 5 mins
+3. Fix clang-tidy warnings and API changes [issue #889](https://github.com/eclipse-iceoryx/iceoryx/issues/889), Christian, 10 mins
+4. Best practices for Pull Requests, Christian 5 mins
 
 ## Minutes
+
+Guide to write unit tests in iceoryx: https://github.com/eclipse-iceoryx/iceoryx/blob/master/doc/website/advanced/best-practice-for-testing.md
+
+Getting started with development: https://github.com/eclipse-iceoryx/iceoryx/blob/master/doc/website/advanced/installation-guide-for-contributors.md
+
+
