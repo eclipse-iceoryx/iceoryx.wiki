@@ -9,7 +9,7 @@
 
 * Christian Eltzschig, Apex.AI
 * Mathias "Bob" Kraus, Apex.AI
-4 Joel, Bosch
+* Joel, Bosch
 * Tom Hudson, Bosch
 
 ## Agenda
