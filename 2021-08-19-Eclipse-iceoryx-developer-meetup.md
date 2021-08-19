@@ -8,6 +8,7 @@
 ## Attendees
 
 * Christian Eltzschig, Apex.AI
+* Dietrich Krönke, Apex.AI
 * Matthias Killat, Apex.AI
 * Mathias "Bob" Kraus, Apex.AI
 
