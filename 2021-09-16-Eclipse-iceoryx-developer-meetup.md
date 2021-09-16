@@ -15,5 +15,6 @@
 2. Does anyone would like to contribute a feature?, 2 mins
 3. Public/private API in documentation [issue#745](https://github.com/eclipse-iceoryx/iceoryx/issues/745), Hoinkis, 10 mins
 4. iceoryx for inter-docker communication, Eltzschig, 10 min
+5. iceoryx goes Rust, Kraus, 10 min  
 
 ## Minutes
