@@ -12,6 +12,7 @@
 
 ## Agenda
 1. General: Are there other agenda points?, 2 mins
+2. Iceoryx 2.0 Release Plan: https://projects.eclipse.org/projects/technology.iceoryx/releases/2.0.0/plan, 15 mins
 
 ## Minutes
 1.
