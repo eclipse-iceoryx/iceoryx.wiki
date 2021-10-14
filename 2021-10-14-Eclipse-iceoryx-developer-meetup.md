@@ -11,6 +11,5 @@
 
 ## Agenda
 1. General: Are there other agenda points?, 2 mins
-2. QNX compilation issue, https://github.com/eclipse-iceoryx/iceoryx/issues/939. 10 mins 
 
 ## Minutes
