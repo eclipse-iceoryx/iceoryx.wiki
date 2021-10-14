@@ -12,5 +12,6 @@
 
 ## Agenda
 1. General: Are there other agenda points?, 2 mins
+2. Discussion of android support: https://github.com/eclipse-iceoryx/iceoryx/issues/942
 
 ## Minutes
