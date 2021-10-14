@@ -8,6 +8,7 @@
 ## Attendees
 
 * Christian Eltzschig, Apex.AI
+* Vamsi Krishna, Lear corp
 
 ## Agenda
 1. General: Are there other agenda points?, 2 mins
