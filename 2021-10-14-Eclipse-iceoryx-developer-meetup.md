@@ -8,8 +8,6 @@
 ## Attendees
 
 * Christian Eltzschig, Apex.AI
-* Matthias Killat, Apex.AI
-* Vamsi Krishna, Lear Corp
 
 ## Agenda
 1. General: Are there other agenda points?, 2 mins
