@@ -8,10 +8,21 @@
 ## Attendees
 
 * Simon Hoinkis, Apex.AI
+* Dietrich Krönke, Apex.AI
+* Mathias "Bob" Kraus, Apex.AI
 
 ## Agenda
 1. General: Introduction of new participants, 10 mins
-1. General: Are there other agenda points?, 2 mins
-1. EclipseCon 2021, Hoinkis, 10 mins
+2. General: Are there other agenda points?, 2 mins
+3. EclipseCon 2021, Hoinkis, 10 mins
 
 ## Minutes
+
+### 3. EclipseCon 2021
+
+Two talks about iceoryx took place:
+
+* [Zero-copy data transfer in ROS 2](https://eclipsecon.app.swapcard.com/event/eclipsecon-2021/planning/UGxhbm5pbmdfNjA4NTQw)
+* [Open-Source in Safety-Critical Systems? How does that work?](https://eclipsecon.app.swapcard.com/event/eclipsecon-2021/planning/UGxhbm5pbmdfNjA4NTQx)
+
+Links to the recording on YouTube will be added.
