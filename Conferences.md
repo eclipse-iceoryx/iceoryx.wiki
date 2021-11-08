@@ -13,14 +13,14 @@ None
 * **Date/time**: October 27, 2021, 14:50 PM CET
 * **Speaker**: simon.hoinkis [at] apex.ai
 * **Topic**: Open-Source in Safety-Critical Systems? How does that work?
-* **Video**: https://eclipsecon.app.swapcard.com/event/eclipsecon-2021/planning/UGxhbm5pbmdfNjA4NTQx
+* **Video**: https://www.youtube.com/watch?v=e20Y2yeiD1M
 
 ### EclipseCon, [Online](https://www.eclipsecon.org/2021/)
 
 * **Date/time**: October 26, 2021, 03:10 PM CET
 * **Speaker**: matthias.killat [at] apex.ai
 * **Topic**: Zero-copy data transfer in ROS 2
-* **Video**: https://eclipsecon.app.swapcard.com/event/eclipsecon-2021/planning/UGxhbm5pbmdfNjA4NTQw
+* **Video**: https://www.youtube.com/watch?v=SO4cSE8Go1c
 
 ### FOSDEM, [Online](https://fosdem.org/2021/)
 
