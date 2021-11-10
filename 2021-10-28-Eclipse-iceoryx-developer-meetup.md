@@ -23,7 +23,7 @@
 Two talks about iceoryx took place:
 
 * [Zero-copy data transfer in ROS 2](https://eclipsecon.app.swapcard.com/event/eclipsecon-2021/planning/UGxhbm5pbmdfNjA4NTQw)
+   * https://www.youtube.com/watch?v=SO4cSE8Go1c
 * [Open-Source in Safety-Critical Systems? How does that work?](https://eclipsecon.app.swapcard.com/event/eclipsecon-2021/planning/UGxhbm5pbmdfNjA4NTQx)
+   * https://www.youtube.com/watch?v=e20Y2yeiD1M
 
-https://www.youtube.com/watch?v=SO4cSE8Go1c
-https://www.youtube.com/watch?v=e20Y2yeiD1M
