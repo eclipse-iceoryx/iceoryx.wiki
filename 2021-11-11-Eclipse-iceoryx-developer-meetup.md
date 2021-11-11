@@ -9,12 +9,12 @@
 
 * Michael Pöhnl, Apex.AI
 * Simon Hoinkis, Apex.AI
-* Ulrick Eck, TUM
+* 
 
 ## Agenda
 1. General: Introduction of new participants, 10 mins
 2. General: Are there other agenda points?, 2 mins
-3. Configurable memory locality, Eck, 20 mins
+3. iceoryx without the RouDi daemon?, Pöhnl, 20 mins
 
 ## Minutes
 
