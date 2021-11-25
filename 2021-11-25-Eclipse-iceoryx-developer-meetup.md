@@ -9,11 +9,54 @@
 
 * Michael Pöhnl, Apex.AI
 * Simon Hoinkis, Apex.AI
-* 
+* Dietrich Krönke, Apex.AI
+* Mathias "Bob" Kraus, Apex.AI
+* Matthias Killat, Apex.AI
+* Ulrich Eck, TUM, Chair for Computer Aided Medical Procedures
+* Pablo Inigoblasco, IB Robotics
 
 ## Agenda
 1. General: Introduction of new participants, 10 mins
 2. General: Are there other agenda points?, 2 mins
 3. Configurable memory locality, , 20 mins
+4. Memory allocation alternatives compared to MemPools - to be discussed next time
 
 ## Minutes
+3. Use-case - Data flow processing System
+  * Zero-copy for the whole processing pipeline
+  * async inputs from cameras
+  * every output port is a ringbuffer
+  * CUDA is used heavily to perform computation
+  * scheduling between threads is carried out in different ways
+  * currently best-effort with dropping of frames
+  * fusing happens according to (approximately) matching timestamps
+  * limitations due to iceoryx not being aware of CUDA memory on GPU
+  * with iceoryx this is run as multiple processes instead of one monolithic application
+  * performs image and geometry processing
+  * uses multiple servers:
+    * each one uses iceoryx 
+    * data capturing and time synchronization
+    * viewer
+    * computation
+    * rudp for network
+    * 700ms from capture to display (<1s)
+  * constant chunk sizes are sufficient since image sizes are constant
+  * number of cameras changes
+  * memory static - memory is acquired at the start and does not increase
+  * worst case assumption or make algorithm not exceed memory for algorithm output
+  * conflicting use case real-time best-effort (regular publish-subscribe depending on queue size)
+  * or slow down to be able to process everything (blocking publisher)
+  * uses iceoryx 1.0.1
+  * one user launches multiple docker containers
+  
+4. Potential of iceoryx extension for use case
+  * device memory on GPU/CUDA - already planned (but no schedule)
+  * dedicated memory segments for different purposes and potentially on different devices
+  * configure a publisher to use a specific memory pool by name (e.g user names)
+  * memory pools associated with e.g. NUMA core
+
+
+               
+
+
+
