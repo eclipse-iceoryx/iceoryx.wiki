@@ -50,13 +50,16 @@
   * one user launches multiple docker containers
   
 2. Potential of iceoryx extension for TUM use-case
-  * device memory on GPU/CUDA - already planned (but no schedule)
+  * device memory on GPU/CUDA - already planned (but no time schedule yet)
   * dedicated memory segments for different purposes and potentially on different devices
   * configure a publisher to use a specific memory pool by name (e.g user names)
-  * memory pools associated with e.g. NUMA core
+  * different memory pools can associated with e.g. NUMA core
   * full windows support (only nice to have, due to windows based front-end)
 
 3. rmw_iceoryx as alternative in ROS 2
+  * useable for ROS applications on the same machine
+  * currently not under development
+  * contributions welcome
 
 
                
