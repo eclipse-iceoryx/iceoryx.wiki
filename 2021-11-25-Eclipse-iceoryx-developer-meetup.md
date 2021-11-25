@@ -22,7 +22,7 @@
 4. Memory allocation alternatives compared to MemPools - to be discussed next time
 
 ## Minutes
-1. Use-case - Data flow processing System TUM Computer Aided Medical Procedures
+1. Use-case - Data-flow Processing System TUM (Computer Aided Medical Procedures)
   * zero-copy for the whole processing pipeline
   * async inputs from cameras
   * performs image and geometry processing
