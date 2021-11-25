@@ -54,6 +54,9 @@
   * dedicated memory segments for different purposes and potentially on different devices
   * configure a publisher to use a specific memory pool by name (e.g user names)
   * memory pools associated with e.g. NUMA core
+  * full windows support (only nice to have, due to windows based front-end)
+
+5. rmw_iceoryx as alternative in ROS 2
 
 
                
