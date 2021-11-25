@@ -40,7 +40,7 @@
     * computation
     * rudp for network
     * 700ms from capture to display (<1s)
-  * constant chunk sizes are sufficient since image sizes are constant
+  * constant chunk sizes are sufficient since image sizes and related data are constant
   * number of cameras changes
   * memory static - memory is acquired at the start and does not increase
   * worst case assumption or make algorithm not exceed memory for algorithm output
