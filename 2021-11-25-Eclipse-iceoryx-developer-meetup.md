@@ -22,7 +22,7 @@
 4. Memory allocation alternatives compared to MemPools - to be discussed next time
 
 ## Minutes
-3. Use-case - Data flow processing System TUM Computer Aided Medical Procedures
+1. Use-case - Data flow processing System TUM Computer Aided Medical Procedures
   * Zero-copy for the whole processing pipeline
   * async inputs from cameras
   * every output port is a ringbuffer
@@ -33,7 +33,7 @@
   * limitations due to iceoryx not being aware of CUDA memory on GPU
   * with iceoryx this is run as multiple processes instead of one monolithic application
   * performs image and geometry processing
-  * uses multiple servers:
+  * uses multiple servers over network
     * each one uses iceoryx 
     * data capturing and time synchronization
     * viewer
@@ -49,14 +49,14 @@
   * uses iceoryx 1.0.1
   * one user launches multiple docker containers
   
-4. Potential of iceoryx extension for use case
+2. Potential of iceoryx extension for TUM use-case
   * device memory on GPU/CUDA - already planned (but no schedule)
   * dedicated memory segments for different purposes and potentially on different devices
   * configure a publisher to use a specific memory pool by name (e.g user names)
   * memory pools associated with e.g. NUMA core
   * full windows support (only nice to have, due to windows based front-end)
 
-5. rmw_iceoryx as alternative in ROS 2
+3. rmw_iceoryx as alternative in ROS 2
 
 
                
