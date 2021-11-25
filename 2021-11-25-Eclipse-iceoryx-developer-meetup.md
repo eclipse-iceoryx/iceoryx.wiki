@@ -22,7 +22,7 @@
 4. Memory allocation alternatives compared to MemPools - to be discussed next time
 
 ## Minutes
-3. Use-case - Data flow processing System
+3. Use-case - Data flow processing System TUM Computer Aided Medical Procedures
   * Zero-copy for the whole processing pipeline
   * async inputs from cameras
   * every output port is a ringbuffer
