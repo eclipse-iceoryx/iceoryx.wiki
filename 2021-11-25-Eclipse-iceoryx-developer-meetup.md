@@ -41,11 +41,12 @@
     * rudp for network
     * 700ms from capture to display (<1s)
   * constant chunk sizes are sufficient since image sizes and related data are constant
-  * number of cameras changes
+  * number of cameras can change (more is usually better but requires more memory)
   * memory static - memory is acquired at the start and does not increase
-  * worst case assumption or make algorithm not exceed memory for algorithm output
-  * conflicting use case real-time best-effort (regular publish-subscribe depending on queue size)
-  * or slow down to be able to process everything (blocking publisher)
+    * worst case assumption or make algorithm not exceed memory for algorithm output
+  * conflicting use cases 
+    * real-time best-effort - regular publish-subscribe (drops data depending on queue size)
+    * slow down to be able to - process everything (could be done by blocking publisher)
   * uses iceoryx 1.0.1
   * one user launches multiple docker containers
   
