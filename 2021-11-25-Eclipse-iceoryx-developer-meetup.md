@@ -23,16 +23,16 @@
 
 ## Minutes
 1. Use-case - Data flow processing System TUM Computer Aided Medical Procedures
-  * Zero-copy for the whole processing pipeline
+  * zero-copy for the whole processing pipeline
   * async inputs from cameras
+  * performs image and geometry processing
   * every output port is a ringbuffer
   * CUDA is used heavily to perform computation
   * scheduling between threads is carried out in different ways
-  * currently best-effort with dropping of frames
-  * fusing happens according to (approximately) matching timestamps
+    * currently best-effort with dropping of frames
+    * fusing happens according to (approximately) matching timestamps
   * limitations due to iceoryx not being aware of CUDA memory on GPU
   * with iceoryx this is run as multiple processes instead of one monolithic application
-  * performs image and geometry processing
   * uses multiple servers over network
     * each one uses iceoryx 
     * data capturing and time synchronization
