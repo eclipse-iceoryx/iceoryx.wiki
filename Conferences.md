@@ -20,7 +20,7 @@ None
 * **Date/time**: October 26, 2021, 03:10 PM CET
 * **Speaker**: matthias.killat [at] apex.ai
 * **Topic**: Zero-copy data transfer in ROS 2
-* **Video**: https://www.youtube.com/watch?v=SO4cSE8Go1c
+* **Video**: https://www.youtube.com/watch?v=gbSBRqLCVjE
 
 ### FOSDEM, [Online](https://fosdem.org/2021/)
 
