@@ -17,7 +17,7 @@
 ## Agenda
 1. General: Introduction of new participants, 10 mins
 2. General: Are there other agenda points?, 2 mins
-3. Open issues to discuss, Michael, 30 mins
+3. Open (bug) issues to discuss, Michael, 30 mins
 
 
 ## Minutes
