@@ -8,11 +8,14 @@
 ## Attendees
 
 * Michael Pöhnl, Apex.AI
+* Simon Hoinkis, Apex.AI
+* Matthias Killat, Apex.AI
+* Mathias "Bob" Kraus, Apex.AI
 * Andreas Riexinger, Bosch
 * Benjamin Perseghetti, Rudis Labs
 * Simon Hoinkis, Apex.AI
 * Dietrich Krönke, Apex.AI 
-* Mathias "Bob" Kraus, Apex.AI
+
 * Marika Lehmann, Apex.AI
 * Christian Eltzschig, Apex.AI
 
