@@ -21,3 +21,10 @@
 4. Moving design documents to respective packages, Hoinkis, 5 mins
 
 ## Minutes
+
+3. Bugfixes for `v2.0`
+
+- #939 is trivial, Bob will fix
+- #1121 MaKi will fix this in CW8
+- #1118 left-over from before `cxx::expected` @elfenpiff
+
