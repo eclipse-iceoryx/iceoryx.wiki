@@ -24,18 +24,17 @@
 
 3. Bugfixes for `v2.0`
 
-- Prio1
-  - Features!
-- Prio2
-  - #939 is trivial, Bob
-  - #1121 Fix this in CW8, MaKi
-  - #1118 left-over from before `cxx::expected`, Christian
-  - #722 Publisher has no read access, Simon
-- Prio3
-  - #1120 nice to have, if there is time, MaKi
-
-- Cleaned up `v2.0` and `Sprint` board
+   - Prio1
+     - Features!
+   - Prio2
+     - #939 is trivial, Bob
+     - #1121 Fix this in CW8, MaKi
+     - #1118 left-over from before `cxx::expected`, Christian
+     - #722 Publisher has no read access, Simon
+   - Prio3
+     - #1120 nice to have, if there is time, MaKi
+   - Cleaned up `v2.0` and `Sprint` board
 
 4. Design docs on iceoryx.io
 
-- Unrevised design docs should not be added to iceory.io
+   - Unrevised design docs should not be added to iceory.io
