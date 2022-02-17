@@ -18,6 +18,6 @@
 1. General: Introduction of new participants, 10 mins
 2. General: Are there other agenda points?, 2 mins
 3. Bugfixes for `v2.0`, Hoinkis, 30 mins
-
+4. Moving design documents to respective packages, Hoinkis, 5 mins
 
 ## Minutes
