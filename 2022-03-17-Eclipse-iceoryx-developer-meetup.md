@@ -18,4 +18,19 @@
 
 ## Minutes
 
+3. Release 3.0 timeline
+
+### What went bad
+
+* Code freeze, this term should be avoided, bug fixes are also code
+   * Leads to uncessary questions: Are bug fixes still allowed?
+
+### Proposed timeline for `v3.0`
+
+0. 
+1. Feature freeze, -4 weeks days before the release date
+2. Integration & test phase (e.g. ROS), -4 weeks till 0 days before the release
+3. Documentation phase, -4 weeks till -14 days before the release date
+4. Release validation phase, -14 days till 0 days before the release date
+5. Release date :tada: 
 
