@@ -14,7 +14,7 @@
 ## Agenda
 1. General: Introduction of new participants, 10 mins
 2. General: Are there other agenda points?, 2 mins
-3. 
+3. Updates on rmw_iceoryx, Michael, 10 mins
 
 
 ## Minutes
