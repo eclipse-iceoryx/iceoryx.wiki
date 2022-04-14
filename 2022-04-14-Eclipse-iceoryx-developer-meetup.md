@@ -29,6 +29,7 @@
 - extend set version script
   - run geoffrey for every example before release
   - run plantuml for every design doc
+- Improve CI performance by running whole CI pipeline only when source code was changed
 - QNX CI job
 - arm64 CI job: #1208
 - markdown linter & spell checker
