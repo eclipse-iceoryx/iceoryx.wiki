@@ -9,6 +9,8 @@
 
 * Michael Pöhnl, Apex.AI
 * Mathias "Bob" Kraus, Apex.AI
+* Marika Lehmann, Apex.AI
+* Christian "Ronny" Eltzschig, Apex.AI
 
 
 ## Agenda
