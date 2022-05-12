@@ -17,6 +17,6 @@
 
 1. General: Introduction of new participants, 10 mins
 2. General: Are there other agenda points?, 2 mins
-3. New logger design, Bob 10 mins
+3. New logger design, Bob 30 mins
 
 ## Minutes
