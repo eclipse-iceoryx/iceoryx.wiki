@@ -4,3 +4,4 @@ Welcome to the iceoryx wiki!
 * [Conferences](https://github.com/eclipse/iceoryx/wiki/Conferences)
 * [Developer meetup](https://github.com/eclipse/iceoryx/wiki/Developer-meetup)
 * [Deep Dive Sessions](https://github.com/eclipse-iceoryx/iceoryx/wiki/Deep-Dive-Sessions)
+* [Maintainer Wiki](https://github.com/eclipse-iceoryx/iceoryx/wiki/Maintainer-Wiki)
