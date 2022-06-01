@@ -1,10 +1,10 @@
 Come chat with us about Eclipse iceoryx!
 
-# Upcoming conferences:
+# Upcoming conferences & talks:
 
 None
 
-# Past conferences:
+# Past conferences & talks:
 
 ## 2021
 
