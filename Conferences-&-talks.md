@@ -2,7 +2,12 @@ Come chat with us about Eclipse iceoryx!
 
 # Upcoming conferences & talks:
 
-None
+###  Virtual Eclipse Community MeetUp, Online
+
+* **Date/time**: June 7, 2022, 17:00 PM CET
+* **Speaker**: simon.hoinkis [at] apex.ai
+* **Topic**: Eclipse iceoryx Blueberry - Speeds up AUTOSAR Adaptive
+* **Video**: https://www.crowdcast.io/e/june7_22_eclipsemeetup
 
 # Past conferences & talks:
 
@@ -21,6 +26,13 @@ None
 * **Speaker**: matthias.killat [at] apex.ai
 * **Topic**: Zero-copy data transfer in ROS 2
 * **Video**: https://www.youtube.com/watch?v=gbSBRqLCVjE
+
+###  Virtual Eclipse Community MeetUp, Online
+
+* **Date/time**: June 8, 2021, 17:00 PM CET
+* **Speaker**: simon.hoinkis [at] apex.ai
+* **Topic**: Introducing Eclipse iceoryx Almond (v1.0.0)
+* **Video**: https://www.youtube.com/watch?v=giLPYIRBQkw
 
 ### FOSDEM, [Online](https://fosdem.org/2021/)
 
