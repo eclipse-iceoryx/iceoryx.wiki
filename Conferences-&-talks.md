@@ -2,14 +2,18 @@ Come chat with us about Eclipse iceoryx!
 
 # Upcoming conferences & talks:
 
+None
+
+# Past conferences & talks:
+
+## 2022
+
 ###  Virtual Eclipse Community MeetUp, Online
 
 * **Date/time**: June 7, 2022, 17:00 PM CET
 * **Speaker**: simon.hoinkis [at] apex.ai
 * **Topic**: Eclipse iceoryx Blueberry - Speeds up AUTOSAR Adaptive
-* **Video**: https://www.crowdcast.io/e/june7_22_eclipsemeetup
-
-# Past conferences & talks:
+* **Video**: https://www.youtube.com/watch?v=FEaI5oKlYbc
 
 ## 2021
 
