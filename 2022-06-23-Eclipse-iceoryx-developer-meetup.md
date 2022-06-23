@@ -13,8 +13,10 @@
 
 ## Agenda
 1. General: Introduction of new participants, 10 mins
-2. General: Are there other agenda points?, 2 mins
-3. Foobar
+1. General: Are there other agenda points?, 2 mins
+1. Error Handling, 30 mins
+1. iceoryx-rs release, 10 mins
+1. Foobar
 
 ## Minutes
 
