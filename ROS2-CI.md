@@ -2,7 +2,7 @@ A small how-to for triggering the ROS2 CI with a custom iceoryx branch.
 
 The steps from this article should be performed every time the `ros2.repos` file is changed in order to detect breakages early in the update cycle.
 
-- go to [ci.ros2.org](ci.ros2.org) and log in
+- go to [ci.ros2.org](https://ci.ros2.org) and log in
   - only a few maintainer have the access rights
   - to get access open an issue in [ros2-gbp/iceoryx-release](https://github.com/ros2-gbp/iceoryx-release) similar to [this](https://github.com/ros2-gbp/iceoryx-release/issues/1)
 - the Jenkins dashboard shows all the available jobs
