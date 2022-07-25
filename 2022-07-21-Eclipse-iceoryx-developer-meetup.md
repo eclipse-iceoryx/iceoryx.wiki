@@ -27,10 +27,10 @@
 
 | Ruleset    | `U` mandatory |
 |------------|---------------|
-|MisraC      | Yes           |
-|MisraC++08  | No, just for hex/octal |
-|AUTOSARC++14| No, just for hex/octal           |
-|MisraC++2x  | ?           |
-|CERTC++16   | No            |
+|MIRSA C      | Yes           |
+|MIRSA C++08  | No, just for hex/octal |
+|AUTOSAR C++14| No, just for hex/octal           |
+|MISRA C++2x  | ?           |
+|CERT C++16   | No            |
 
 Final decision: Remove `U` suffix and don't enforce it.
