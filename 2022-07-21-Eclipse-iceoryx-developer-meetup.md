@@ -23,7 +23,7 @@
 
 ## Minutes
 
-3. `U` suffix
+3. `U` suffix for unsigned integers
 
 | Ruleset    | `U` mandatory |
 |------------|---------------|
