@@ -39,7 +39,7 @@
       * 2nd big topic is: How are the errors communicated to the user if we don't use exceptions?
       * `cxx::future` is not movable, `cxx::promise` is movable
       * Prototype is available on branch: https://github.com/MatthiasKillat/iceoryx/tree/iox-futures-experimental
-   * Simon raised question about timeline, Apex.AI will focus on certifaction in 2022
+   * Simon raised question about timeline, Apex.AI will focus on certification in 2022
       * Hemal confirmed that Avin wants to contribute `cxx::future` to `iceoryx_hoofs`
       * Matthias has the idea to move it to `iceoryx_dust` (deemed useful software thingies, "only quality level 2")
    * Matthias has the idea to create specialsed futures for `ara::com`, not part of `iceoryx_hoofs` from his point of view
