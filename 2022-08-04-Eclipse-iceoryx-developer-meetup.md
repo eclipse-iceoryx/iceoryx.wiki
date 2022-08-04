@@ -61,7 +61,7 @@
       * `cxx::multimap` would also be nice to have
    * Matthias recommended to mock memory allocation, is stack-only usage ok?
    * Allocation part of `prefix_tree` could be moved to `iceoryx_dust`
-   * Branch name of `prefix_tree` prototype: 
+   * Branch name of `prefix_tree` prototype: https://github.com/eclipse-iceoryx/iceoryx/pull/1057
    * Simon proposed to create a design document to discuss implementation details upfront
    * Hemal confirmed that Avin systems wants to contribute their `cxx::map` implementation
    * Matthias asked if `cxx::map` shall be exchangeable via shared memory? Hemal confirmed this.
@@ -73,7 +73,7 @@
 
 1. Prioritization
    
-   * Apex.AI as few resources for new implementation in the upcoming months
+   * Apex.AI as few resources for new implementations in the upcoming months
    * `cxx::future` is top prio for Avin systems 
 
 
