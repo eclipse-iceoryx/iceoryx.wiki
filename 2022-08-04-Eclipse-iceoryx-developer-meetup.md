@@ -30,7 +30,7 @@
    
    * What is the reason for implemeting `cxx::future`?
       * Matthias assumes the reason to be static memory
-      * Hemal no heap usage and no exceptions
+      * Hemal confirmed no heap usage and no exceptions shall be used
    * Matthias provides an overview over `cxx::future` prototype
       * Explained what a future is used for
       * The same test is implemented for both `std::future` and `cxx::future`
