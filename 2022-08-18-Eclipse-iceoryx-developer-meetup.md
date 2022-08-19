@@ -9,14 +9,19 @@
 ## Attendees 
 
 * Simon Hoinkis, Apex.AI GmbH
+* Dietrich Krönke, Apex.AI GmbH
 
 
 ## Agenda
 1. General: Introduction of new participants, 10 mins
 1. General: Are there other agenda points?, 2 mins
-
+1. Upcoming merges in the holiday season
 
 ## Minutes
 
+3. Upcoming merges in the holiday season
 
+These two PR should be merged with prio 1:
 
+* https://github.com/eclipse-iceoryx/iceoryx/pull/1584
+* https://github.com/eclipse-iceoryx/iceoryx/pull/1583
