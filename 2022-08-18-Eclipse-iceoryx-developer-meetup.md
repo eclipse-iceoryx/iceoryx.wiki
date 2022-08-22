@@ -21,7 +21,7 @@
 
 3. Upcoming merges in the holiday season
 
-These two PR should be merged with prio 1:
+These two PR should be merged with prio 1, set a tag `v2.90.0` afterwards:
 
 * https://github.com/eclipse-iceoryx/iceoryx/pull/1584
 * https://github.com/eclipse-iceoryx/iceoryx/pull/1583
