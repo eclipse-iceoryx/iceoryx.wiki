@@ -18,7 +18,7 @@
 ## Agenda
 1. General: Introduction of new participants, 10 mins
 1. General: Are there other agenda points?, 2 mins
-1. Discussion about AUTOSAR rule
+1. Discussion about AUTOSAR rules
    1. `A12.8.7`
    1. `A15.4.2`
    1. `A8.2.1`
