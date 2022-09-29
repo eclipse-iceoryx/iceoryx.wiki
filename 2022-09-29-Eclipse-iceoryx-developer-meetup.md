@@ -20,7 +20,7 @@
 1. General: Introduction of new participants, 10 mins
 1. General: Are there other agenda points?, 2 mins
 1. NXP slides
-1. `iceoryx_hoofs` Coding rules: `CamelCase` or `snake_case`
+1. ~~`iceoryx_hoofs` Coding rules: `CamelCase` or `snake_case`~~ Moved to the next meetup
 
 ## Minutes
 
