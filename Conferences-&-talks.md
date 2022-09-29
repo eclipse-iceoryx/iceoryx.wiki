@@ -2,7 +2,13 @@ Come chat with us about Eclipse iceoryx!
 
 # Upcoming conferences & talks:
 
-None
+## 2022
+
+###  [EclipseCon Automotive Community Day](https://wiki.eclipse.org/EclipseCon_2022_Automotive_Community_Day), Ludwigsburg, Germany
+
+* **Date/time**: October 24, 2022, 11:30 PM CET
+* **Speaker**: simon.hoinkis [at] apex.ai
+* **Topic**: Eclipse iceoryx Blueberry - Automotive@Eclipse
 
 # Past conferences & talks:
 
