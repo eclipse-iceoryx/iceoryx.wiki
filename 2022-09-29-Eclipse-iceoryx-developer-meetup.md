@@ -55,11 +55,11 @@
 * iceoryx experience
    * Good experience :)
    * `iox::gw::GatewayGeneric` not super useful
-   * Port queue full behaviour, notification when a sample is dropped would be nice
+   * Port queue full behaviour, notification when a sample is dropped would be nice, a middle way would be useful
 
 ### Action items
 
 * Create two new issues to discuss the details and roadmap
-   * Physically contiguous buffers
-   * FreeRTOS port
+   * Physically contiguous buffers @Christian
+   * FreeRTOS port @Christian
       * Exchangeable IPC channel
