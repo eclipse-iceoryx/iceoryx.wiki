@@ -9,6 +9,9 @@
 ## Attendees 
 
 * Simon Hoinkis, Apex.AI GmbH
+* Mathias "Bob" Kraus, Apex.AI GmbH
+* Marika Lehmann, Apex.AI GmbH
+* Christian Eltzschig, Apex.AI GmbH
 
 ## Agenda
 1. General: Introduction of new participants, 10 mins
