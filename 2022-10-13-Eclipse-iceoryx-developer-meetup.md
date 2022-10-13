@@ -16,3 +16,5 @@
 1. `iceoryx_hoofs` Coding rules: `CamelCase` or `snake_case`
 
 ## Minutes
+
+3. Tendency is to go for `CamelCase` to prevent confusion e.g. `iox::unique_ptr` with `std::unique_ptr` hence `iox::UniquePtr`
