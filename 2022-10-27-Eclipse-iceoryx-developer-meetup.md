@@ -16,6 +16,7 @@
 ## Agenda
 1. General: Introduction of new participants, 10 mins
 1. General: Are there other agenda points?, 2 mins
+1. `iceoryx_hoofs` Coding rules: `CamelCase` or `snake_case`
 
 ## Minutes
 
