@@ -8,15 +8,14 @@
 
 ## Attendees 
 
-* Simon Hoinkis, Apex.AI GmbH
 * Mathias "Bob" Kraus, Apex.AI GmbH
 * Marika Lehmann, Apex.AI GmbH
-* Dietrich Krönke, Apex.AI GmbH
-* M. Fatih Cint (Autoware Foundation)
+* Matthias Killat, Apex.AI GmbH
+* Michael Pöhnl, Apex.AI GmbH
 
 ## Agenda
 1. General: Introduction of new participants, 10 mins
 1. General: Are there other agenda points?, 2 mins
-
+1. Celebrating 1k stars
 
 ## Minutes
