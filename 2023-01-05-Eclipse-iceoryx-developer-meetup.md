@@ -16,3 +16,5 @@
 
 
 ## Minutes
+
+Meetup did not take place due to no attendees showing up.
