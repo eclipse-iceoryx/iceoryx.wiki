@@ -2,6 +2,12 @@ Come chat with us about Eclipse iceoryx!
 
 # Upcoming conferences & talks:
 
+## 2023
+
+* None
+
+# Past conferences & talks:
+
 ## 2022
 
 ###  [Embedded Software Engineering Congress](https://ese-kongress.de/frontend/index.php), Sindelfingen, Germany
@@ -9,10 +15,6 @@ Come chat with us about Eclipse iceoryx!
 * **Date/time**: December 08, 2022, 16:45 PM CET
 * **Speaker**: simon.hoinkis [at] apex.ai
 * **Topic**:  Writing Safety-Critical C++ for Automotive Systems - Practical examples from the open-source project Eclipse iceoryx 
-
-# Past conferences & talks:
-
-## 2022
 
 ###  [EclipseCon Automotive Community Day](https://wiki.eclipse.org/EclipseCon_2022_Automotive_Community_Day), Ludwigsburg, Germany
 
