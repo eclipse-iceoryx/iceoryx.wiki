@@ -17,7 +17,7 @@
 3. Planning for `v3.0` release, Kraus/Hoinkis, 1h
    1. Setup voting for release name
    1. Go through the `v3.0`, move issues to the next release and get an overview what still needs to be done
-   1. Currently, roughly 80% of the classes in `iceoryx_hoofs` are `snake_case`, fix the `CamelCase` ones before the release?
+   1. Currently, roughly 80% of the classes in `iceoryx_hoofs` are `snake_case`, fix the `CamelCase` ones before the release to avoid future API breakage?
 
 ## Minutes
 
