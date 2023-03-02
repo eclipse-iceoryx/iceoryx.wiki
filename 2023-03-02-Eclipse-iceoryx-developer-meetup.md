@@ -10,6 +10,10 @@
 
 * Mathias "Bob" Kraus, Apex.AI GmbH
 * Simon Hoinkis, Apex.AI GmbH
+* Marika Lehmann, Apex.AI GmbH
+* Dietrich Krönke, Apex.AI GmbH
+* Christian Eltzschig, Apex.AI GmbH
+* Michael "MP" Pöhnl, Apex.AI GmbH
 
 ## Agenda
 1. General: Introduction of new participants, 10 mins
