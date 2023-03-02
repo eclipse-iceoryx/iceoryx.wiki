@@ -27,6 +27,6 @@
 ## Minutes
 
 3. Discussion about whether a release is sensible or not as there and nearly no new features on `master` and only quality improvements. New users would be based on the latest code base like e.g. include paths.
-  1. Decision is that there will be no `v3.0` release in the near future
+   1. Decision is that there will be no `v3.0` release in the near future
 4. ECA check is failing for https://github.com/eclipse-iceoryx/iceoryx/pull/1925 and it is not clear why
 
