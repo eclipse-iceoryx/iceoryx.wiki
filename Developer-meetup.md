@@ -1,4 +1,4 @@
-The Eclipse iceoryx developer meetup happens bi-weekly on Thursday.
+The Eclipse iceoryx developer meetup happens monthly on the first Thursday.
 Dates and time for your specific timezone can be seen in the [ROS calendar](https://calendar.google.com/calendar/u/0/embed?src=agf3kajirket8khktupm9go748@group.calendar.google.com) 
 
 * [2023-07-20](https://github.com/eclipse-iceoryx/iceoryx/wiki/2023-07-20-Eclipse-iceoryx-developer-meetup)
