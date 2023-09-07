@@ -22,7 +22,9 @@
     - it does not help in any way since the proposed solution is always to add/remove the header from the list
 3. Can we move away from Zoom for our dev meetings? 5 mins,  Mathias "Bob" Kraus
 4. Can we use cirrus-ci for FreeBSD and macOS tests? 10 mins,  Mathias "Bob" Kraus
-
+5. Delete GCC 5.4? 5 mins, Mathias "Bob" Kraus
+6. Enable C++17, 10 min, Mathias "Bob" Kraus
+7. When will the v3.0 release happen?, Mathias "Bob" Kraus
 
 ## Minutes
 
@@ -30,3 +32,6 @@
 2. Script kept but not run in the CI anymore, Bob will create a PR
 3. There are privacy concerns with Zoom, alternatives are: Jitsi (requires an account lately, using a private Jitsi server is not an option, e.g. https://meet.in-berlin.de/ https://jitsi.freifunk-duesseldorf.de/), need to consult Andreas Riexinger about possible Eclipse requirements
 4. GitHub Action Runner Setup is currently used for Ubuntu and macOS, FreeBSD is running on macOS, which makes it very slow, needs to be carefully evaluated whether cirrus CI fulfills the requirement of iceoryx, build examples: https://cirrus-ci.com/build/4804090664845312 Cirrus CI offers aarch64 build, the proposal is to first start with the FreeBSD as this is the most problematic job and caused a lot of issues in the past
+5. GCC 5.4 is not needed anymore, Bob will create a PR
+6. Needs to be carefully evaluated, can be addressed after the v3.0 release, can we do a user survey? Simon to do a survey
+7. No new major features on `master`, hence decision made in February still holds, that a release should be only done if a new features for the user are available, decision will be postponed to the next meetup, proposal: clean up folder structure and naming convention of `iceoryx_hoofs` and `iceoryx_dust`
