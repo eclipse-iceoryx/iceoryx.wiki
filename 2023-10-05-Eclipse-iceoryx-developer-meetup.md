@@ -24,7 +24,7 @@
 2. Still open are
     - only one reviewer
     - switching away from Zoom
-        - according to Andreas Rixinger this is not a problem https://github.com/eclipse-iceoryx/iceoryx/pull/2008#issuecomment-1721215324
+        - according to Andy Riexinger this is not a problem https://github.com/eclipse-iceoryx/iceoryx/pull/2008#issuecomment-1721215324
     - Cirrus CI for FreeBSD
     - switch to C++17
     - v3.0 release
