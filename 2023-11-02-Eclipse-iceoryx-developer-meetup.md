@@ -23,6 +23,7 @@
     - switch to C++17
     - v3.0 release
 3. Softening the flat include structure a bit (iox/header.hpp, iox/posix/header.hpp and iox/concurrent/header.hpp), 10 mins, Mathias "Bob" Kraus
+4. Does anybody know why the meetup does not appear in the ROS calendar?, 5 mins, Mathias "Bob" Kraus
 
 ## Minutes
 
