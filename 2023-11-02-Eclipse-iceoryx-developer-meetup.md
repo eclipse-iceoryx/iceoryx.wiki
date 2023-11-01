@@ -24,8 +24,9 @@
     - switch to C++17
     - v3.0 release
 3. Softening the flat include structure a bit (iox/header.hpp, iox/posix/header.hpp and iox/concurrent/header.hpp), 10 mins, Mathias "Bob" Kraus
-4. Cleanup relevant issues for a v3.0 release (https://github.com/eclipse-iceoryx/iceoryx/projects/5), 15 min, Mathias "Bob" Kraus
-5. If there is time, talk about a common coding style for iceoryx, 15 min, Mathias "Bob" Kraus
+4. Any objections to update gTest to the latest v1.14 release?, 5 mins, Mathias "Bob" Kraus
+5. Cleanup relevant issues for a v3.0 release (https://github.com/eclipse-iceoryx/iceoryx/projects/5), 15 min, Mathias "Bob" Kraus
+6. If there is time, talk about a common coding style for iceoryx, 15 min, Mathias "Bob" Kraus
     - currently it is different for parts of hoofs and the rest of the codebase
     - see also
         - https://github.com/eclipse-iceoryx/iceoryx/wiki/2022-10-13-Eclipse-iceoryx-developer-meetup
