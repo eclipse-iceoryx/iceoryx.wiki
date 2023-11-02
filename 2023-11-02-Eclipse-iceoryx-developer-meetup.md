@@ -8,12 +8,15 @@
 
 ## Attendees 
 
-* 
-*
-*
+* Christian Eltzschig, Apex.AI Inc
+* Matthias Killat, Apex.AI Inc
+* Marika Lehmann, Apex.AI Inc
+* Mathias Kraus, Soon at ekxide
+* Graham Palmer, Latitude AI
 
 ## Agenda
 
+0. Introduction and general chat 
 1. Move the Developer meetup to another day or to an earlier time on the first Thursday in the month, 5 mins, Mathias "Bob" Kraus 
     - Does anybody know why the meetup does not appear in the ROS calendar?
 2. Tasks and open issues from https://github.com/eclipse-iceoryx/iceoryx/wiki/2023-10-05-Eclipse-iceoryx-developer-meetup#minutes, 5 mins, Mathias "Bob" Kraus
@@ -52,6 +55,5 @@
 
 ## Minutes
 
-1.
-2.
-3.
+0. general conversation about iceoryx
+1-6: Postponed to next developer meetup
