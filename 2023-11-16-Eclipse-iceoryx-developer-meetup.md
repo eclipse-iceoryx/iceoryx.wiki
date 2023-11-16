@@ -8,12 +8,14 @@
 
 ## Attendees 
 
-* 
-* 
-* 
+* Marika Lehmann, Apex.AI
+* Simon Hoinkis, Apex.AI
+* Christian Eltzschig, Apex.AI
+* Mathias Kraus, ekxide
 
 ## Agenda
  
+0. Eclipse self service, 5 mins, Simon
 1. Move the Developer meetup to another day or to an earlier time on the first Thursday in the month, 5 mins, Mathias "Bob" Kraus 
     - Does anybody know why the meetup does not appear in the ROS calendar?
 2. Tasks and open issues from https://github.com/eclipse-iceoryx/iceoryx/wiki/2023-10-05-Eclipse-iceoryx-developer-meetup#minutes, 5 mins, Mathias "Bob" Kraus
@@ -52,13 +54,30 @@
         - deprecate snake_case classes with v4 using the C++ deprecate attribute
         - if someone wants to keep the snake_case classes it is a simple using declaration in their code
         - for methods and functions we could think of a similar strategy
-
+7. How to inform people about the Rust implementation on iceoryx.io, Christian, 5 min
 
 ## Minutes
 
-1. 
-2.
-3.
-4.
-5.
-6.
+0. Simon will look at the self service option; is not critical and can be done when we have time
+1. New meeting date is first Tuesday of the month at 5 p.m. CET
+    - if there is high demand a meeting in the middle of the month can be requested
+    - check who else can add the meeting date to the ROS calendar -> Simon takes care
+2. Update link in governance.md to the new element based video chat -> Mathias takes care
+3. Relax flat include structure
+    - posix is flat include and flat `iox`namespace
+    - concurrent is flat include and `iox::concurrent` namespace
+    - units is flat include and `iox::units` namespace
+    - non public API has a `iox/detail/foo.hpp` include and is in the `iox::detail` namespace
+    - non public API of bigger modules, like `cli` can opt in for `iox/detail/cli` and `iox::detail::cli`
+    - public API is in `iox/header.hpp`
+4. Create a PR to move to C++17
+    - merge the PR only once C++23 is officially released which should be the case at the end of November 2023
+5. Reduced list but can be reduce later on even more
+6. Postponed to next meetup
+7. Update iceoryx.io
+    - maybe also register iceoryx.rs
+    - maybe restructure iceoryx.io for the new Rust implementation
+
+Next meeting
+- move `dust` to `iceoryx_hoofs` or `iceoryx_hoofs/experimental` or `iceoryx_hoofs/addons`?
+- which additional packages to release, e.g. `gateway`, ARA COM and RMW and Rust binding, ROS release?
