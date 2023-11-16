@@ -71,7 +71,8 @@
     - non public API of bigger modules, like `cli` can opt in for `iox/detail/cli` and `iox::detail::cli`
     - public API is in `iox/header.hpp`
 4. Create a PR to move to C++17
-    - merge the PR only once C++23 is officially released which should be the case at the end of November 2023
+    - ~~merge the PR only once C++23 is officially released which should be the case at the end of November 2023~~
+        - it seems it takes until December for the official announcement so we merge it immediately
 5. Reduced list but can be reduce later on even more
 6. Postponed to next meetup
 7. Update iceoryx.io
