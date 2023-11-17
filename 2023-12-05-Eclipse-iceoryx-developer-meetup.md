@@ -15,8 +15,8 @@
 ## Agenda
 
 1. Look at the open tasks from previous meetings, 10 min, Mathias
-    - [ ] Move to C++17
-    - [ ] Update link in governance.md to the new element based video chat
+    - [x] Move to C++17
+    - [x] Update link in governance.md to the new element based video chat
     - [ ] Adding the new meeting date to the ROS 2 calendar
     - [ ] Update iceoryx.io to inform about the new Rust implementation
           - maybe also register iceoryx.rs
