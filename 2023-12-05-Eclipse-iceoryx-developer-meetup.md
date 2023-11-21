@@ -29,7 +29,8 @@
     - Cyclone DDS gateway
     - bindings like ARA COM, RMW and Rust
     - ROS release?
-4. If there is time, talk about a common coding style for iceoryx, 15 min, Mathias
+4. Remuve test IDs, 10 min, Christian
+5. If there is time, talk about a common coding style for iceoryx, 15 min, Mathias
     - currently it is different for parts of hoofs and the rest of the codebase
     - see also
         - https://github.com/eclipse-iceoryx/iceoryx/wiki/2022-10-13-Eclipse-iceoryx-developer-meetup
@@ -58,3 +59,4 @@
 2. 
 3. 
 4. 
+5. 
