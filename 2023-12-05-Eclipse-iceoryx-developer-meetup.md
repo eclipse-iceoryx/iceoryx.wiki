@@ -8,9 +8,11 @@
 
 ## Attendees 
 
-* 
-* 
-* 
+* Simon Hoinkis, Apex.AI
+* Graham Palmer, Latitude AI
+* Dietrich Krönke, Apex.AI
+* Matthias Killat, Apex.AI
+* Mathias Kraus, ekxide
 
 ## Agenda
 
@@ -21,7 +23,7 @@
     - [ ] Update iceoryx.io to inform about the new Rust implementation
           - maybe also register iceoryx.rs
           - how to restructure iceoryx.io for the new Rust implementation
-    - [ ] Eclipse self service for iceoryx
+    - [x] Eclipse self service for iceoryx
           - not critical and can be done when we have time
 2. Shall we move the classes from `dust` back to `iceoryx_hoofs` or `iceoryx_hoofs/experimental` or `iceoryx_hoofs/addons`, 10 min, Christian
     - this will simplify the ROS release
@@ -29,7 +31,7 @@
     - Cyclone DDS gateway
     - bindings like ARA COM, RMW and Rust
     - ROS release?
-4. Remuve test IDs, 10 min, Christian
+4. Remove test IDs, 10 min, Christian
 5. If there is time, talk about a common coding style for iceoryx, 15 min, Mathias
     - currently it is different for parts of hoofs and the rest of the codebase
     - see also
@@ -55,8 +57,23 @@
 
 ## Minutes
 
-1. 
-2. 
-3. 
-4. 
-5. 
+2. Move dust classes to hoofs
+   - we need to specify which AUTOSAR rules we follow
+   - we need to have a list of classes/header the rules are applied to
+   - maybe also a matrix which indicate
+      - coverage (>30, >50, >80)
+      - static analyzer (clang-tidy, Axivion)
+   - revisit after v3.0 release
+3. Release with v3.0
+   - Cyclone DDS maybe
+   - ARA COM maybe, Simon
+   - RMW iceoryx, Simon
+   - iceoryx-rs maybe, Mathias
+   - ROS release? to be decided later, currently there is not much of a benefit
+4. Necessary evil. We would need to have an alternative solution before they can be removed
+5. postponed to next meeting
+
+## Topics for next meetings
+
+1. Move C-binding to separate repo?
+   - #2030
