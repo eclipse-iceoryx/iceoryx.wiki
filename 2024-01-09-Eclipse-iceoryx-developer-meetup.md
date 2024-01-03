@@ -31,7 +31,7 @@
         - snake_case for variables and members (members with a m_ prefix)
         - snake_case for type traits, they are similar to variables in template meta-programming after all
         - CamelCase for enums
-        - SCREAMING_SNAKE_CASE for enum tags
+        - SCREAMING_SNAKE_CASE for enum tags (we might need to rethink this; according to the C++ core guidelines this should be avoided to prevent name clashes with macros)
         - SCREAMING_SNAKE_CASE for constants
     - it's basically what we have now but defines one style in case there are currently two in use
         - snake_case for some classes and methods in `hoofs` and `dust`
