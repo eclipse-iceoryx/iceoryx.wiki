@@ -1,0 +1,23 @@
+# Eclipse iceoryx developer meetup
+
+**Date:**  2024/01/16
+
+**Time:** 17:00 CET
+
+**Link:** https://app.element.io/jitsi.html#conferenceDomain=meet.element.io&conferenceId=JitsiVtfrqukadefbqiqfxryxabai&userId=&roomId=!AooDAAwkyNWwkMElpt%3Agitter.im&roomName=eclipse%2Ficeoryx&startWithAudioMuted=true&startWithVideoMuted=true&language=en
+
+## Attendees 
+
+*
+*
+*
+
+## Agenda
+
+1. Introduction to iceoryx2, 45 min, Christian
+2. Q&A, 15 min
+
+## Minutes
+
+1.
+2.
