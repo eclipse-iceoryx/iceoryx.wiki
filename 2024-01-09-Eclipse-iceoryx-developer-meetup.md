@@ -33,14 +33,15 @@
         - CamelCase for classes to prevent confusion with STL types
         - snake_case for free functions and methods
         - snake_case for variables and members (members with a m_ prefix)
-        - snake_case for type traits, they are similar to variables in template meta-programming after all
+        - snake_case for type traits, they are similar to variables in template meta-programming after all and are quite often used on the same line like STL type traits
         - CamelCase for enums
         - SCREAMING_SNAKE_CASE for enum tags (we might need to rethink this; according to the C++ core guidelines this should be avoided to prevent name clashes with macros)
         - SCREAMING_SNAKE_CASE for constants
+        - SCREAMING_SNAKE_CASE for macros but with an `IOX_` prefix
     - it's basically what we have now but defines one style in case there are currently two in use
-        - snake_case for some classes and methods in `hoofs` and `dust`
+        - snake_case for some classes and methods in `hoofs`
         - CamelCalse for classes and lowerCamelCase for methods in the remaining codebase
-        - since the API surface in `posh` is smaller than in `hoofs` or `dust`, going with snake_case for methods should have the lesser impact than the other way around
+        - since the API surface in `posh` is smaller than in `hoofs`, going with snake_case for methods should have the lesser impact than the other way around
         - we can provide a using declaration for classes with snake_case during the v3 lifetime with a doxygen deprecation warning
         - deprecate snake_case classes with v4 using the C++ deprecate attribute
         - if someone wants to keep the snake_case classes it is a simple using declaration in their code
