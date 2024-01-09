@@ -8,9 +8,13 @@
 
 ## Attendees 
 
-*
-*
-*
+* Matthias Killat, Apex.AI
+* Simon Hoinkis, Apex.AI
+* Graham Palmer, Latitude AI
+* Christian Eltzschig, Apex.AI
+* Marika Lehmann, Apex.AI
+* Dennis Liu
+* Mathias Kraus,ekxide
 
 ## Agenda
 
@@ -44,8 +48,10 @@
 
 ## Minutes
 
-1.
-2.
+1. Move everything to the next meetup
+2. There was consensus on the proposal
+    - We need to think about the SCREAMING_SNAKE_CASE
+    - this is something for the v4 release to not delay the v3 release even more
 
 ## Topics for future meetings
 
