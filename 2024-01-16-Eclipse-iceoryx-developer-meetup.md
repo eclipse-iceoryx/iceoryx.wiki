@@ -6,6 +6,8 @@
 
 **Link:** https://app.element.io/jitsi.html#conferenceDomain=meet.element.io&conferenceId=JitsiVtfrqukadefbqiqfxryxabai&userId=&roomId=!AooDAAwkyNWwkMElpt%3Agitter.im&roomName=eclipse%2Ficeoryx&startWithAudioMuted=true&startWithVideoMuted=true&language=en
 
+**iceory2 repo:** https://github.com/eclipse-iceoryx/iceoryx2
+
 ## Attendees 
 
 *
