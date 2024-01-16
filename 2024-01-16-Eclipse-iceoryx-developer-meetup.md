@@ -11,7 +11,10 @@ Yo can join directly from the browser and don't need an app.
 1. Open the link in a private window of your browser if you are concerned regarding privacy issues with zoom
 2. Use the `Join from Your Browser` link at the bottom of the page
 
+## Interesting Links
+
 **iceory2 repo:** https://github.com/eclipse-iceoryx/iceoryx2
+**iceory2 roadmap:** https://github.com/eclipse-iceoryx/iceoryx2/blob/main/ROADMAP.md
 
 ## Attendees 
 
