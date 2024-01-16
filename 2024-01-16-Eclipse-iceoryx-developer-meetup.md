@@ -14,6 +14,7 @@ Yo can join directly from the browser and don't need an app.
 ## Interesting Links
 
 **iceory2 repo:** https://github.com/eclipse-iceoryx/iceoryx2
+
 **iceory2 roadmap:** https://github.com/eclipse-iceoryx/iceoryx2/blob/main/ROADMAP.md
 
 ## Attendees 
