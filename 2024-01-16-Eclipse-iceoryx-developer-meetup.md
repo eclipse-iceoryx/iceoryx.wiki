@@ -20,9 +20,7 @@ Yo can join directly from the browser and don't need an app.
 
 ## Attendees 
 
-*
-*
-*
+* quite a lot of people
 
 ## Agenda
 
@@ -31,5 +29,5 @@ Yo can join directly from the browser and don't need an app.
 
 ## Minutes
 
-1.
-2.
+1. Was a great presentation with a comparison of iceoryx1 and iceoryx2
+2. Some interesting questions regarding the extensibility of iceoryx2
