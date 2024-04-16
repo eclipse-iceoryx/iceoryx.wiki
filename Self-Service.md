@@ -11,7 +11,7 @@
 
 ### otterdog dashboard
 
-- https://otterdog.eclipse.org/projects/technology.iceory
+- https://otterdog.eclipse.org/projects/technology.iceoryx
 
 ## otterdog documentation and reference config
 
