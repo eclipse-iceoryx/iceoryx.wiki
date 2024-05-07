@@ -11,7 +11,7 @@ https://giphy.com/gifs/hail-hypnotoad-rou0CTAp6Z8VW/fullscreen
 ## Attendees 
 
 * Mathias Kraus, ekxide IO GmbH
-* Alex Nolley, Latitude AI
+* Christian Eltzschig, ekxide IO GmbH
 * Graham Palmer, Latitude AI
 
 ## Agenda
