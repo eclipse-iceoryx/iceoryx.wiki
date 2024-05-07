@@ -22,10 +22,13 @@ https://giphy.com/gifs/hail-hypnotoad-rou0CTAp6Z8VW/fullscreen
           - maybe also register iceoryx.rs
           - how to restructure iceoryx.io for the new Rust implementation
 2. What's the state of the iceoryx1 v3.0 release and what needs to be done to bring it over the finish line, 10 min, Mathias
+3. General chat
 
 ## Minutes
 
-1. 
+1. Nothing new
+2. Postponed to next meeting
+3. Nice developer chat
 
 ## Topics for future meetings
 
