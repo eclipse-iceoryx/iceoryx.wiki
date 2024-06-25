@@ -36,6 +36,15 @@ https://giphy.com/gifs/hail-hypnotoad-rou0CTAp6Z8VW/fullscreen
     * jumps into the future can still happen with the monotonic clock
     * when RouDi checks for the last heartbeat, it might have a timestamp after a jump which is too far into the future compared to the heartbeat timestamp
 
+1.2 There is a mutex to guard adding and removing subscriber queues to the publisher
+  * the mutex also needs to be locked when the publisher accesses the subscriber queues for publishing
+  * this is quite fast since there is no contention unless subscriber are added or removed from the publisher
+  * nevertheless, there is a small window in which the application could terminate abnormally and leave a locked mutex behind
+  * this usually only happens on either:
+    * a crash -> can be prevented on the application side by e.g. not running threads in parallel when publishing smaples
+    * not handling signals which leads to not running the destructors -> can be prevented by handling signals
+    * sending `SIGKILL` -> unfortunately this is also done by RouDi when monitoring in turned on and RouDi does not receive a heartbeat for some time; RouDi assumes the application is unresponsive and sends a `SIGKILL` in order to safely reclaim the resources
+
 2.1 Possible solution for the monitoring issue
   * create a timer_create abstraction
   * use that abstraction in combination with a blocking semaphore wait instead of the semaphore timed_wait
