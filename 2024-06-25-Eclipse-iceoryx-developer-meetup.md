@@ -8,6 +8,11 @@
 
 https://giphy.com/gifs/hail-hypnotoad-rou0CTAp6Z8VW/fullscreen
 
+## Issues to be discussed
+
+- https://github.com/eclipse-iceoryx/iceoryx/issues/2193
+- https://github.com/eclipse-iceoryx/iceoryx/issues/325
+
 ## Attendees 
 
 * 
