@@ -8,6 +8,8 @@
 
 https://giphy.com/gifs/hail-hypnotoad-rou0CTAp6Z8VW/fullscreen
 
+## Skipped - next meetup will be in July
+
 ## Talking points
 
 Please join the iceoryx gitter chat on https://gitter.im/eclipse/iceoryx and propose talking points for the agenda.
