@@ -8,7 +8,7 @@
 
 https://giphy.com/gifs/hail-hypnotoad-rou0CTAp6Z8VW/fullscreen
 
-## Skipped - next meetup will be in July
+## Skipped - next meetup will be in August
 
 ## Talking points
 
