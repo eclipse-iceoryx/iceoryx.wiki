@@ -23,9 +23,9 @@ If there are no points on the agenda (except looking at eh open tasks from previ
 1. Look at the open tasks from previous meetings, 10 min, Mathias
     - [ ] Adding the new meeting date to the ROS 2 calendar
     - [x] Update iceoryx.io to inform about the new Rust implementation
-          - [ ] maybe also register iceoryx.rs
           - how to restructure iceoryx.io for the new Rust implementation
-2. 
+    - [ ] Check to register iceoryx.rs and maybe iceoryx.com
+2.
 3.
 
 ## Minutes
