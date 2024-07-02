@@ -12,7 +12,7 @@ https://giphy.com/gifs/hail-hypnotoad-rou0CTAp6Z8VW/fullscreen
 
 Please join the iceoryx gitter chat on https://gitter.im/eclipse/iceoryx and propose talking points for the agenda.
 
-If there are no points on the agenda (except looking at eh open tasks from previous meetings) the day before the meeting, the meeting will be skipped.
+If there are no points on the agenda (except looking at the open tasks from previous meetings) the day before the meeting, the meeting will be skipped.
 
 ## Attendees 
 
