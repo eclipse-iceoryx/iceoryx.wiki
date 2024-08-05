@@ -1,3 +1,5 @@
+# !!!Skipped for this time!!!
+
 # Eclipse iceoryx developer meetup
 
 **Date:**  2024/08/06
