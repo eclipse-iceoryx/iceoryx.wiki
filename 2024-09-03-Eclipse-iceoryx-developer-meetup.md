@@ -1,6 +1,6 @@
 # Eclipse iceoryx developer meetup
 
-**Date:**  2024/08/06
+**Date:**  2024/09/03
 
 **Time:** 17:00 CEST
 
