@@ -6,8 +6,6 @@
 
 **Link:** https://eclipse.zoom.us/j/95918504483?pwd=RWM5Y1pkeStKVDZsU09EY1hnclREUT09
 
-https://giphy.com/gifs/hail-hypnotoad-rou0CTAp6Z8VW/fullscreen
-
 ## Talking points
 
 Please join the iceoryx gitter chat on https://gitter.im/eclipse/iceoryx and propose talking points for the agenda.
