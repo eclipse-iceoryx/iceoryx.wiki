@@ -22,10 +22,10 @@ If there are no points on the agenda (except looking at the open tasks from prev
     - [ ] Adding the new meeting date to the ROS 2 calendar
     - [ ] Check to register iceoryx.rs and maybe iceoryx.com
 2. Presenting all the cool new features of iceoryx2, 30 min, Christian and Mathias
-3. `iceoryx1` `v3.0`
+3. `iceoryx1` `v3.0` sync
     - [ ] Release name with `C` :chocolate_bar: :coffee: :cake: :cupcake: :coconut: 
     - [ ] Release validation sync
-    - [ ] Planned date
+    - [ ] Planned date?
 
 ## Minutes
 
