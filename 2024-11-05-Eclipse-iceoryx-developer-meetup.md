@@ -46,6 +46,9 @@ If there are no points on the agenda (except looking at the open tasks from prev
       2. Different terminology in iceoryx1 vs. 2
          1. iceoryx2 publisher does not do any event notification, trigger the notifier manually
    8. Mathias walks through the example `event_multiplexing`
+   9. Mathias shows the `iox2` tooling similar to ROS 2 (`iox2 --help`)
+   10. Mathias shows GUI called mission control of their internal reference system
+      1. One can see the nodes, CPU, memory, frequency stats, etc.
 3. 
 
 ## Topics for future meetings
