@@ -14,7 +14,7 @@ If there are no points on the agenda (except looking at the open tasks from prev
 
 ## Attendees 
 
-* Matthias "Bob" Kraus, Ekxide GmbH
+* Matthias "Bob" Kraus, ekxide IO GmbH
 * Ryan Brightwell, Latitude.AI
 * Mike Kaliman, Latitude.AI
 * Graham Palmer, Latitude.AI
