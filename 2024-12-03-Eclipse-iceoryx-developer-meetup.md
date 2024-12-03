@@ -27,7 +27,8 @@ If there are no points on the agenda (except looking at the open tasks from prev
 ## Minutes
 
 1. Skipped
-2. dynamic memory allocation for shared memory
+2. New features:
+   - dynamic memory allocation for shared memory
 
 ## Topics for future meetings
 
