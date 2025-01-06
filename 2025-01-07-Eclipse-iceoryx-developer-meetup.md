@@ -21,7 +21,7 @@ If there are no points on the agenda (except looking at the open tasks from prev
 1. Look at the open tasks from previous meetings, 10 min, Mathias
     - [ ] Adding the new meeting date to the ROS 2 calendar
     - [ ] Check to register iceoryx.rs and maybe iceoryx.com
-2.
+2. Discussing classic iceoryx v3.0.0 release
 
 ## Minutes
 
