@@ -34,4 +34,9 @@ If there are no points on the agenda (except looking at the open tasks from prev
    - #2301 - If 32-bit support is needed will be known by the end of March 2025
    - No hurries in releasing v3.0
 
+1. Latitude AI plans to upstream a few changes
+   - Likely not ABI breaking
+   - Not a pressing issue
+   - Rather not block the release and target a `v3.1`
+
 ## Topics for future meetings
