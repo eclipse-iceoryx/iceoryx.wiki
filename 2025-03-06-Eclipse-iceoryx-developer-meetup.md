@@ -28,7 +28,7 @@ If there are no points on the agenda (except looking at the open tasks from prev
 
 ## Minutes
 
-1. v3.0 release
+1. v3.0 classic release
    - #2414 - waiting for changes from contributor
    - #2408 - waiting for listener changes
    - #2301 - If 32-bit support is needed will be known by the end of March 2025
