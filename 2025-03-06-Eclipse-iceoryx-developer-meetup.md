@@ -18,7 +18,7 @@ If there are no points on the agenda (except looking at the open tasks from prev
 * Mathias, ekxide IO
 * Graham, Latitude AI
 * Ryan, Latitude AI
-* Simon Hoinkis Apex.AI GmbH
+* Simon Hoinkis, Apex.AI GmbH
 
 ## Agenda
 
