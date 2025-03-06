@@ -23,7 +23,15 @@ If there are no points on the agenda (except looking at the open tasks from prev
 ## Agenda
 
 1. Discussing classic iceoryx v3.0.0 release
+1. iceoryx classic vs. iceoryx2
+1. Latitude AI plans to upstream a few changes
 
 ## Minutes
+
+1. v3.0 release
+   - #2414 - waiting for changes from contributor
+   - #2408 - waiting for listener changes
+   - #2301 - If 32-bit support is needed will be known by the end of March 2025
+   - No hurries in releasing v3.0
 
 ## Topics for future meetings
